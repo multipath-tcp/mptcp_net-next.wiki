@@ -16,6 +16,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
 
 ### Resources
 
+* [[Design]]
 * [[Status]]
 * [[Meetings]]
 * Mailing list: https://lists.01.org/mailman/listinfo/mptcp
