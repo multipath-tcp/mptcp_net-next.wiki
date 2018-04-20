@@ -1,0 +1,22 @@
+# Linux MPTCP Upstream Project
+
+### Overview
+
+The goal of this community is to add an implementation of the MPTCP protocol ([RFC 6824](https://tools.ietf.org/html/rfc6824)) to the upstream Linux kernel.
+
+Our basic guidelines for an upstreamable implementation are:
+
+* TCP complexity can't increase. It's already a complex, performance-sensitive piece of software that every Linux user depends on. Intrusive changes have a risk of creating bugs or changing operation of the stack in unexpected ways.
+
+* sk_buff structure size can't get bigger. It's already large and, if anything, the maintainers hope to reduce its size. Changes to the data structure size are amplified by the large number of instances in a busy system.
+
+* An additional protocol like MPTCP should be opt-in, so users of regular TCP continue to get the same type of connection and performance unless MPTCP is requested.
+
+The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled kernel available, however it was developed with different requirements in mind and is not upstreamable as-is.
+
+### Resources
+
+* [[Meetings]]
+* Mailing list: https://lists.01.org/mailman/listinfo/mptcp
+* Repository: https://github.com/multipath-tcp/mptcp_net-next.git
+
