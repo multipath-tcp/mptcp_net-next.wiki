@@ -10,7 +10,7 @@ Join at https://talky.io/mptcp_upstreaming
 
 ### Previous Meeting Minutes
 
-* [2018-05-31](https://lists.01.org/pipermail/mptcp/2018-May/000637.html)
+* [2018-05-31](https://lists.01.org/pipermail/mptcp/2018-May/000638.html)
 * [2018-05-24](https://lists.01.org/pipermail/mptcp/2018-May/000635.html)
 * [2018-05-17](https://lists.01.org/pipermail/mptcp/2018-May/000631.html)
 * [2018-05-08](https://lists.01.org/pipermail/mptcp/2018-May/000622.html)
