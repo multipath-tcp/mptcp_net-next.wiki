@@ -6,10 +6,11 @@ Join at https://talky.io/mptcp_upstreaming
 
 ### Next Meeting 
 
-* [2018-06-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20180626)
+* [2018-07-05](https://annuel2.framapad.org/p/mptcp_upstreaming_20180705)
 
 ### Previous Meeting Minutes
 
+* [2018-06-26](https://lists.01.org/pipermail/mptcp/2018-June/000671.html)
 * [2018-06-13](https://lists.01.org/pipermail/mptcp/2018-June/000669.html)
 * [2018-06-07](https://lists.01.org/pipermail/mptcp/2018-June/000663.html)
 * [2018-05-31](https://lists.01.org/pipermail/mptcp/2018-May/000638.html)
