@@ -18,6 +18,9 @@
 
 * Avoid adding locks to coordinate access to data that's shared between subflows. Utilize capabilities like compare-and-swap (cmpxchg), atomics, and RCU to deal with shared data efficiently.
 
+
+***
+
 ### Metadata Queuing
 
 Our multipath TCP architecture in the Linux kernel needs to propagate MPTCP metadata between the upper mptcp_sock layer and TCP option handling in each TCP subflow.
