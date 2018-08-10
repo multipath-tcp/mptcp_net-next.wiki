@@ -49,6 +49,8 @@ DSS mappings are closely tied to packet data, so a natural place to add the DSS 
 
 #### Outgoing non-DSS options
 
-Other MPTCP options like ADD_ADDR or REMOVE_ADDR need to be sent, either as part of an ACK packet or a data packet with sufficient option space. 
+Other MPTCP options like ADD_ADDR or REMOVE_ADDR need to be sent, either as part of an ACK packet or a data packet with sufficient option space. Ideally the functionality is also generic enough to use when completing the MPTCP connection handshake.
 
-**Proposal:** Add a lockless linked list to `struct subflow_sock`. Options would be added without acquiring a lock, and each packet send (ACK or data) would check for options awaiting transmission. The mptcp_sock would request an ACK send when it enqueues an option request.
+**Proposal:** Add a function to directly send an ACK with a specified MPTCP option payload.
+
+**Alternative:** Add a lockless linked list to `struct subflow_sock`. Options would be added without acquiring a lock, and each packet send (ACK or data) would check for options awaiting transmission. The mptcp_sock would request an ACK send when it enqueues an option request.
