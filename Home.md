@@ -14,6 +14,10 @@ Our basic guidelines for an upstreamable implementation are:
 
 The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled kernel available, however it was developed with different requirements in mind and is not upstreamable as-is.
 
+### Talks
+
+* Netdev 0x12 (July 2018): https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel
+
 ### Resources
 
 * Mailing list: https://lists.01.org/mailman/listinfo/mptcp
