@@ -2,11 +2,9 @@
 
 The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time / 6pm Central European Time (generally 16:00 UTC during summer/daylight time, and 17:00 UTC during standard time).
 
-Join at https://talky.io/mptcp_upstreaming
-
 ### Next Meeting 
 
-* [2018-10-10](https://annuel2.framapad.org/p/mptcp_upstreaming_20181010)
+* [2018-10-11](https://annuel2.framapad.org/p/mptcp_upstreaming_20181011)
 
 ### Previous Meeting Minutes
 
