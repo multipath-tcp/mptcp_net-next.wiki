@@ -9,7 +9,7 @@
 * Stephan shared a userspace path manager draft implementation at https://github.com/brenns10/pathmand
 
 * Peter and Mat have published a patch set showing an MPTCP architecture with a separate socket type for the MPTCP connection and using in-kernel TCP sockets for subflows. The extended sk_buff structure patch is part of 
-this. v2 of this patch set has the receive path implemented. (Patches in [git](https://git.kernel.org/pub/scm/linux/kernel/git/martineau/linux.git/log/?h=mptcp-proposal))
+this. v3 of this patch set can connect, receive, and transmit using a single-subflow IPv4 MPTCP connection. (Patches in [git](https://git.kernel.org/pub/scm/linux/kernel/git/martineau/linux.git/log/?h=mptcp-proposal))
 
 * Ossama has made significant progress on a userspace path manager implementation with the goal to open source it.
 
