@@ -54,3 +54,30 @@ Other MPTCP options like ADD_ADDR or REMOVE_ADDR need to be sent, either as part
 **Proposal:** Add a function to directly send an ACK with a specified MPTCP option payload.
 
 **Alternative:** Add a lockless linked list to `struct subflow_sock`. Options would be added without acquiring a lock, and each packet send (ACK or data) would check for options awaiting transmission. The mptcp_sock would request an ACK send when it enqueues an option request.
+
+***
+
+### API Design
+
+#### Socket creation with `socket()`
+
+By default, TCP sockets will continue to use regular TCP. MPTCP applications will opt in to MPTCP using the socket API.
+
+Our current prototype implements IPPROTO_MPTCP, but this could be switched to AF_MULTIPATH without disrupting a lot of code.
+
+**IPPROTO_MPTCP proposal:** Use the `protocol` parameter in the `socket()` system call to request MPTCP sockets.
+
+Example: `sock = socket(AF_INET, SOCK_STREAM, IPPROTO_MPTCP);`
+
+* MPTCP is a layer above IP and can be grouped with TCP/UDP/UDP-Lite/SCTP/etc. under AF_INET and AF_INET6 families. MPTCP is intended to have a TCP-like interface.
+* Various combinations of AF_INET, AF_INET6, and the IPV6_V6ONLY socket option provide a way to control v4/v6 selection for the initial subflow and whether later subflows may be mixed v4/v6.
+* Compatible with the existing python socket library. It is not clear if any other languages or frameworks have a similar benefit.
+* Could add a BPF_CGROUP hook to rewrite the socket protocol in specific cgroups, which could rewrite the protocol number to make TCP applications in that group use MPTCP by default.
+
+**AF_MULTIPATH proposal:**: Use the `domain` parameter in the `socket()` system call to request MPTCP sockets.
+
+Example: `sock = socket(AF_MULTIPATH, SOCK_STREAM, 0);`
+
+* Similar to AF_KCM, the multipath socket could be thought of as a separate socket type that makes use of TCP sockets, but not itself a direct layer on top of IP.
+* MPTCP might not need everything `inet_create()` does.
+* A BPF_CGROUP hook could rewrite `domain` to make TCP applications in a group default to MPTCP.
