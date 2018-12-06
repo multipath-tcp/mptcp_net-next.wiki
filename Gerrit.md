@@ -105,6 +105,11 @@ git commit --amend    # or `git rebase -i <...>` as before
 git review            # Changes have been updated, by default the target branch is `master`
 ```
 
+To download a change, e.g. https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/436386/1 → ID=436386:
+```bash
+git review -d 436386
+```
+
 You need to rebase your work and send a new version: ideally and to help reviewers, it is better to do that in two phases not to compare two versions with two different bases:
 ```bash
 git checkout my_branch
