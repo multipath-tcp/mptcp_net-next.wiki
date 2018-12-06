@@ -29,8 +29,9 @@ You can setup your account on GerritHub using your Github account: https://gerri
 ### In short:
 ```bash
 GITHUB_NICKNAME=<TODO>
+```
+```bash
 git clone ssh://${GITHUB_NICKNAME}@review.gerrithub.io:29418/multipath-tcp/mptcp_net-next && scp -p -P 29418 ${GITHUB_NICKNAME}@review.gerrithub.io:hooks/commit-msg mptcp_net-next/.git/hooks/
-# sudo pip install git-review ## or check https://www.mediawiki.org/wiki/Gerrit/git-review
 cd mptcp_net-next
 git config --local --add gitreview.username ${GITHUB_NICKNAME}
 cat <<EOF > .gitreview
@@ -40,6 +41,9 @@ port=29418
 project=multipath-tcp/mptcp_net-next
 defaultbranch=master
 EOF
+```
+```bash
+# sudo pip install git-review ## or check https://www.mediawiki.org/wiki/Gerrit/git-review
 ```
 
 ### With explanations:
