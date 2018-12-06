@@ -78,6 +78,10 @@ defaultbranch=master
 
 That's it!
 
+# Getting the notifications
+
+You will automatically receive notifications when you are involved in a Change (as a reviewer, if you are in cc, etc.). But you can also ask to be notified when any new Changes are created for our project by going to: https://review.gerrithub.io/settings/#Notifications (`multipath-tcp/mptcp_net-next` is the project name, then click at least on `Changes`).
+
 # Typical use-cases / workflow
 
 The workflow is basically the same as before but instead of using `git send-email`, `git review` will be used.
