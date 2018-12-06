@@ -1,0 +1,114 @@
+# Why not continuing to use e-mails?
+
+The idea of using a web service like Gerrit would be to help sharing and reviewing patches-set, especially long ones, the ones that takes time before being merged and the ones that need a lot of _back-and-forth_. That's typically what we have in this kind of projects when new "features" need to be developed. It is less needed for projects in maintenance phases (like the [current MPTCP version](https://github.com/multipath-tcp/mptcp)).
+
+Of course, it is still possible to propose Change by using `git send-email` if needed.
+
+# Why Gerrit?
+
+[Gerrit](https://www.gerritcodereview.com/) is quite popular and it is possible to have a free service mirroring changes on the existing Github repo thanks to [gerrithub.io](https://gerrithub.io). It is possible to quickly see all discussions related to the same patch having different versions, see only the differences between any versions of the same patch, add different rules to avoid Git manipulation errors but mainly, it is **easy to use** when everything is setup:
+
+``` bash
+git checkout -b <MY_BRANCH> origin/master
+git commit -s
+git review     ## instead of 'git send-email'
+```
+
+# Setup Gerrit
+
+There are two actions to do once: setup GerritHub and setup your local Git repo
+
+## GerritHub
+
+You can setup your account on GerritHub using your Github account: https://gerrithub.io/login/
+* `DEFAULT` access if you want to do some code contributions
+* or `Reviewer` if you want to start by reviewing existing proposition of code.
+
+## Local Git Repo
+
+### In short:
+```bash
+GITHUB_NICKNAME=<TODO>
+
+git clone ssh://${GITHUB_NICKNAME}@review.gerrithub.io:29418/multipath-tcp/mptcp_net-next && scp -p -P 29418 ${GITHUB_NICKNAME}@review.gerrithub.io:hooks/commit-msg mptcp_net-next/.git/hooks/
+
+sudo pip install git-review ## or check https://www.mediawiki.org/wiki/Gerrit/git-review
+
+cd mptcp_net-next
+
+git config --local --add gitreview.username ${GITHUB_NICKNAME}
+
+cat <<EOF > .gitreview
+[gerrit]
+host=review.gerrithub.io
+port=29418
+project=multipath-tcp/mptcp_net-next
+defaultbranch=master
+EOF
+```
+
+### With explanations:
+
+You now need to clone the Git repo with a Git Hook and optionally write a `.gitreview` file:
+
+* You can clone the repo using HTTP `git clone https://review.gerrithub.io/multipath-tcp/mptcp_net-next` but if you want to contribute, you will prefer having the SSH access:
+
+```bash
+git clone ssh://<YOUR GITHUB NICKNAME>@review.gerrithub.io:29418/multipath-tcp/mptcp_net-next
+```
+
+* You now need to get a Git Hook to automatically add a `Change-Id:` line in your commit. It is used by Gerrit to identify a patch: if you send a new version of your patch, the SHA will be different but this ID in the commit message will help Gerrit to know that it is a new version of an existing patch.
+
+```bash
+scp -p -P 29418 <YOUR GITHUB NICKNAME>@review.gerrithub.io:hooks/commit-msg mptcp_net-next/.git/hooks/
+```
+
+* Note that you can get one command to do the `git clone` and get the Git Hook by looking at this page: https://review.gerrithub.io/admin/projects/multipath-tcp/mptcp_net-next
+
+* (optional) it can be interesting to install and setup [git-review](https://docs.openstack.org/infra/git-review/installation.html) tool to easily send/download patches to/from Gerrit. The setup is easy, use `git review -s` or:
+
+  * Write your Github nickname in your `.git/config`: `git config --local --add gitreview.username <YOUR GITHUB NICKNAME>`
+  * At the root folder of your Git project, you can add a `.gitreview` file containing:
+```java
+[gerrit]
+host=review.gerrithub.io
+port=29418
+project=multipath-tcp/mptcp_net-next
+defaultbranch=master
+```
+
+That's it!
+
+# Typical use-cases / workflow
+
+The workflow is basically the same as before but instead of using `git send-email`, `git review` will be used.
+
+You are starting a new feature:
+```bash
+git checkout -b my_branch master
+(...)                 # work here
+git add -u <...>
+git commit -sm "foo"  # Change-Id has been added
+(...)                 # create more commits if needed
+git review            # new Change created, by default the target branch is `master`
+```
+
+You need to update your patches
+```bash
+git checkout my_branch
+git commit --amend    # or `git rebase -i <...>` as before
+git review            # Changes have been updated, by default the target branch is `master`
+```
+
+You need to rebase your work and send a new version: ideally and to help reviewers, it is better to do that in two phases not to compare two versions with two different bases:
+```bash
+git checkout my_branch
+# step 1: rebasing the work
+git rebase origin/master
+git review --work-in-progress  # change will be marked as WIP and "rebased"
+# step 2: doing extra modifications
+git commit --amend             # or `git rebase -i <...>` as before
+git review --ready             # WIP mark will be removed
+```
+
+Note: it is also possible to use the `--private` mode with Gerrit
