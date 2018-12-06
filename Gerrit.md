@@ -88,7 +88,10 @@ You will automatically receive notifications when you are involved in a Change (
 
 The workflow is basically the same as before but instead of using `git send-email`, `git review` will be used.
 
+## New patch-set
+
 You are starting a new feature:
+
 ```bash
 git checkout -b my_branch master
 (...)                 # work here
@@ -98,24 +101,35 @@ git commit -sm "foo"  # Change-Id has been added
 git review            # new Change created, by default the target branch is `master`
 ```
 
-You need to update your patches
+## Update an existing one
+
+You previously send a first version of your patch-set but you now want to update these patches:
+
 ```bash
 git checkout my_branch
 git commit --amend    # or `git rebase -i <...>` as before
 git review            # Changes have been updated, by default the target branch is `master`
 ```
 
-To download a change, e.g. https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/436386/1 → ID=436386:
+## Download a change
+
+To download a change created or updated by someone else, e.g. the ID [436386](https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/436386/1):
+
 ```bash
 git review -d 436386
 ```
 
-You need to rebase your work and send a new version: ideally and to help reviewers, it is better to do that in two phases not to compare two versions with two different bases:
+## Rebase and rework at the same time
+
+If you need to rebase your work and send a new version, ideally and to help reviewers, it is better to do that in two phases not to compare two versions with two different bases:
+
 ```bash
 git checkout my_branch
+
 # step 1: rebasing the work
 git rebase origin/master
 git review --work-in-progress  # change will be marked as WIP and "rebased"
+
 # step 2: doing extra modifications
 git commit --amend             # or `git rebase -i <...>` as before
 git review --ready             # WIP mark will be removed
