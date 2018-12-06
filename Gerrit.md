@@ -80,7 +80,9 @@ That's it!
 
 # Getting the notifications
 
-You will automatically receive notifications when you are involved in a Change (as a reviewer, if you are in cc, etc.). But you can also ask to be notified when any new Changes are created for our project by going to: https://review.gerrithub.io/settings/#Notifications (`multipath-tcp/mptcp_net-next` is the project name, then click at least on `Changes`).
+You will automatically receive notifications when you are involved in a Change (as a reviewer, if you are in cc, etc.). But you can also ask to be notified when any new Changes are created for our project by going to: https://review.gerrithub.io/settings/#Notifications
+* `multipath-tcp/mptcp_net-next` is the project name
+* then click at least on `Changes`).
 
 # Typical use-cases / workflow
 
