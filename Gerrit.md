@@ -169,4 +169,6 @@ cp .git/hooks/commit-msg /tmp
 git filter-branch -f --msg-filter 'git log -1 --pretty=%B $GIT_COMMIT > msg.txt; /tmp/commit-msg msg.txt; cat msg.txt; rm msg.txt' <LAST_COMMIT_IN_A_PUBLISHED_BRANCH>..HEAD
 ```
 
+## Helpful Hints
+
 Note: it is also possible to use the `--private` mode with Gerrit
