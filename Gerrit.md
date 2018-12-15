@@ -135,4 +135,38 @@ git commit --amend             # or `git rebase -i <...>` as before
 git review --ready             # WIP mark will be removed
 ```
 
+## New patch-set on top of someone else's changes
+
+There are two cases here: either these other changes are already in our Gerrit or changes have been published somewhere else (e.g. RFC for net-next)
+
+### On top of someone else's changes already in Gerrit
+
+Simply create your new commits like you would on top of master but download the other changes first:
+
+```bash
+git review -d 436386  # instead of something like: git checkout -b my_branch master
+(...)                 # work here
+git commit -s         # create more commits if needed
+git review            # new Change created on top of Change 436386, by default the target branch is `master`
+```
+
+### On top of other RFC changes (not in Gerrit)
+
+The easiest way is to also add these other commits in your development branch you publish in Gerrit:
+
+```bash
+git am <patch>                 # or cherry-pick or pull ...
+git commit --amend --no-edit   # to add the Change-Id for Gerrit
+(...)                 # work here
+git commit -s         # create more commits if needed
+git review            # new Changes created including the ones from other people
+```
+
+Note: if you have a bunch of commits where the Change-Id is missing, you can use this command:
+
+```bash
+cp .git/hooks/commit-msg /tmp
+git filter-branch -f --msg-filter 'git log -1 --pretty=%B $GIT_COMMIT > msg.txt; /tmp/commit-msg msg.txt; cat msg.txt; rm msg.txt' <LAST_COMMIT_IN_A_PUBLISHED_BRANCH>..HEAD
+```
+
 Note: it is also possible to use the `--private` mode with Gerrit
