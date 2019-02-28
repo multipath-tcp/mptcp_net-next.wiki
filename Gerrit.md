@@ -9,7 +9,7 @@ Of course, it is still possible to propose Change by using `git send-email` if n
 [Gerrit](https://www.gerritcodereview.com/) is quite popular and it is possible to have a free service mirroring changes on the existing Github repo thanks to [gerrithub.io](https://gerrithub.io). It is possible to quickly see all discussions related to the same patch having different versions, see only the differences between any versions of the same patch, add different rules to avoid Git manipulation errors but mainly, it is **easy to use** when everything is setup:
 
 ``` bash
-git checkout -b <MY_BRANCH> origin/master
+git checkout -b <MY_BRANCH> origin/for-review
 git commit -s
 git review     ## instead of 'git send-email'
 ```
@@ -39,7 +39,7 @@ cat <<EOF > .gitreview
 host=review.gerrithub.io
 port=29418
 project=multipath-tcp/mptcp_net-next
-defaultbranch=master
+defaultbranch=for-review
 EOF
 ```
 ```bash
@@ -73,7 +73,7 @@ scp -p -P 29418 <YOUR GITHUB NICKNAME>@review.gerrithub.io:hooks/commit-msg mptc
 host=review.gerrithub.io
 port=29418
 project=multipath-tcp/mptcp_net-next
-defaultbranch=master
+defaultbranch=for-review
 ```
 
 That's it!
@@ -93,12 +93,12 @@ The workflow is basically the same as before but instead of using `git send-emai
 You are starting a new feature:
 
 ```bash
-git checkout -b my_branch master
+git checkout -b my_branch for-review
 (...)                 # work here
 git add -u <...>
 git commit -sm "foo"  # Change-Id has been added
 (...)                 # create more commits if needed
-git review            # new Change created, by default the target branch is `master`
+git review for-review # new Change created, by default the target branch is `master` if you didn't set a .gitreview file
 ```
 
 ## Update an existing one
@@ -108,7 +108,7 @@ You previously send a first version of your patch-set but you now want to update
 ```bash
 git checkout my_branch
 git commit --amend    # or `git rebase -i <...>` as before
-git review            # Changes have been updated, by default the target branch is `master`
+git review for-review # Changes have been updated, by default the target branch is `master` if you didn't set a .gitreview file
 ```
 
 ## Download a change
@@ -127,7 +127,7 @@ If you need to rebase your work and send a new version, ideally and to help revi
 git checkout my_branch
 
 # step 1: rebasing the work
-git rebase origin/master
+git rebase origin/for-review
 git review --work-in-progress  # change will be marked as WIP and "rebased"
 
 # step 2: doing extra modifications
@@ -141,13 +141,13 @@ There are two cases here: either these other changes are already in our Gerrit o
 
 ### On top of someone else's changes already in Gerrit
 
-Simply create your new commits like you would on top of master but download the other changes first:
+Simply create your new commits like you would on top of `for-review` but download the other changes first:
 
 ```bash
-git review -d 436386  # instead of something like: git checkout -b my_branch master
+git review -d 436386  # instead of something like: git checkout -b my_branch for-review
 (...)                 # work here
 git commit -s         # create more commits if needed
-git review            # new Change created on top of Change 436386, by default the target branch is `master`
+git review for-review # new Change created on top of Change 436386, by default the target branch is `master` if you didn't set a .gitreview file
 ```
 
 ### On top of other RFC changes (not in Gerrit)
@@ -159,7 +159,7 @@ git am <patch>                 # or cherry-pick or pull ...
 git commit --amend --no-edit   # to add the Change-Id for Gerrit
 (...)                 # work here
 git commit -s         # create more commits if needed
-git review            # new Changes created including the ones from other people
+git review for-review # new Changes created including the ones from other people
 ```
 
 Note: if you have a bunch of commits where the Change-Id is missing, you can use this command:
@@ -172,3 +172,12 @@ git filter-branch -f --msg-filter 'git log -1 --pretty=%B $GIT_COMMIT > msg.txt;
 ## Helpful Hints
 
 Note: it is also possible to use the `--private` mode with Gerrit
+
+## Different branches on `mptcp_net-next` repo
+
+- `master` → like multipath-tcp/mptcp's `mptcp_trunk` branch but with less features
+- `net-next` → sync of Dave's net-next
+- `t/upstream` → top of the tree containing our changes on top of net-next
+- `t/*` → other topic: correspond to one commit we want to send upstream (`.topdeps`: parent topic(s) ; `.topmsg`: commit message)
+- `export` → an export of the tree on top of net-next: what we should send upstream
+- `for-review` → same as t/upstream but without TopGit files: can be use as a base and target for your reviews
