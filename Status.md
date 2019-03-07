@@ -13,6 +13,15 @@ this. v3 of this patch set can connect, receive, and transmit using a single-sub
 
 * Ossama has made significant progress on a userspace path manager implementation with the goal to open source it.
 
+### Future Work
+
+* monitoring: is a good idea with socket diag
+* monitoring: is MPTCP working? → ss could answer that
+* monitoring: also an entry in /proc/net/mptcp_net/mptcp (like the mptcp.org implem)
+* tests with kselftests + packetdrill
+* scheduling (via eBPF)
+* path-management (via Netlink)
+
 ### Previous Work
 
 * Mat developed an extensible TCP option framework patch, and Christoph refactored upstream TCP-MD5 and SMC functionality to use it. The idea was to integrate some extensions in to TCP that had utility for existing 
