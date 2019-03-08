@@ -2,7 +2,7 @@
 
 * Christoph keeps the multipath-tcp.org kernel merged with recent kernel releases as part of his maintainership role for the multipath-tcp.org project, and is refactoring parts of the MPTCP implementation to take advantage of newer kernel or TCP features and to align with upstreaming goals.
 
-* Matthieu is setting up and enhancing code review and build automation using [gerrithub.io] (https://review.gerrithub.io/q/project:multipath-tcp/mptcp_net-next)
+* Matthieu is setting up and enhancing code review and build automation using [gerrithub.io](https://review.gerrithub.io/q/project:multipath-tcp/mptcp_net-next)
 
 * Peter and Mat have published a patch set showing an MPTCP architecture with a separate socket type for the MPTCP connection and using in-kernel TCP sockets for subflows. This prototype can connect, receive, and transmit using a single-subflow IPv4 MPTCP connection. Patches are in [git](https://git.kernel.org/pub/scm/linux/kernel/git/martineau/linux.git/log/?h=mptcp-proposal) and [gerrit](https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/446474) (in gerrit, look at the "relation chain" in the upper left part of the page for the patch listing). This patch series has been through several rounds of review, with work in progress to use ULP between the subflow and ULP socket layers.
 
