@@ -4,7 +4,7 @@ The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time 
 
 ### Next Meeting 
 
-* No meeting on the 21th of March because of Netdev 0x13
+* No meeting on the 21st of March because of Netdev 0x13
 * [2019-03-28](https://annuel2.framapad.org/p/mptcp_upstreaming_20190328)
 
 ### Previous Meeting Minutes
