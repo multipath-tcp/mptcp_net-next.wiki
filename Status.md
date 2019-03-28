@@ -18,7 +18,7 @@
 * tests with kselftests + packetdrill
 * scheduling (via eBPF)
 * path-management (via Netlink)
-* prototype features: multiple subflows, DATA_FIN, coupled receive windows, IPv6
+* prototype features: multiple subflows (MP_JOIN), DATA_FIN, coupled receive windows, IPv6
 * documentation: Feature roadmap (initial upstream functionality, follow-on features)
 
 ### Previous Work
