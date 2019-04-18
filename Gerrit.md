@@ -22,7 +22,7 @@ There are two actions to do once: setup GerritHub and setup your local Git repo
 
 You can setup your account on GerritHub using your Github account: https://gerrithub.io/login/
 * `DEFAULT` access if you want to do some code contributions
-* or `Reviewer` if you want to start by reviewing existing proposition of code.
+* (or `Reviewer` if you want to start by reviewing existing proposition of code but it is preferred to have the 'default' account)
 
 ## Local Git Repo
 
@@ -46,37 +46,7 @@ EOF
 # sudo pip install git-review ## or check https://www.mediawiki.org/wiki/Gerrit/git-review
 ```
 
-### With explanations:
-
-You now need to clone the Git repo with a Git Hook and optionally write a `.gitreview` file:
-
-* You can clone the repo using HTTP `git clone https://review.gerrithub.io/multipath-tcp/mptcp_net-next` but if you want to contribute, you will prefer having the SSH access:
-
-```bash
-git clone ssh://<YOUR GITHUB NICKNAME>@review.gerrithub.io:29418/multipath-tcp/mptcp_net-next
-```
-
-* You now need to get a Git Hook to automatically add a `Change-Id:` line in your commit. It is used by Gerrit to identify a patch: if you send a new version of your patch, the SHA will be different but this ID in the commit message will help Gerrit to know that it is a new version of an existing patch.
-
-```bash
-scp -p -P 29418 <YOUR GITHUB NICKNAME>@review.gerrithub.io:hooks/commit-msg mptcp_net-next/.git/hooks/
-```
-
-* Note that you can get one command to do the `git clone` and get the Git Hook by looking at this page: https://review.gerrithub.io/admin/projects/multipath-tcp/mptcp_net-next
-
-* (optional) it can be interesting to install and setup [git-review](https://docs.openstack.org/infra/git-review/installation.html) tool to easily send/download patches to/from Gerrit. The setup is easy, use `git review -s` or:
-
-  * Write your Github nickname in your `.git/config`: `git config --local --add gitreview.username <YOUR GITHUB NICKNAME>`
-  * At the root folder of your Git project, you can add a `.gitreview` file containing:
-```java
-[gerrit]
-host=review.gerrithub.io
-port=29418
-project=multipath-tcp/mptcp_net-next
-defaultbranch=for-review
-```
-
-That's it!
+For more details about that, please see: [Gerrit: setup with explanations](https://github.com/multipath-tcp/mptcp_net-next/wiki/Gerrit:-setup-with-explanations)
 
 # Getting the notifications
 
@@ -88,92 +58,18 @@ You will automatically receive notifications when you are involved in a Change (
 
 The workflow is basically the same as before but instead of using `git send-email`, `git review` will be used.
 
-## New patch-set
-
-You are starting a new feature:
-
 ```bash
 git checkout -b my_branch for-review
 (...)                 # work here
 git add -u <...>
-git commit -sm "foo"  # Change-Id has been added
+git commit -sm "foo"  # Change-Id has been added automatically in the commit message
 (...)                 # create more commits if needed
-git review for-review # new Change created, by default the target branch is `master` if you didn't set a .gitreview file
+git review for-review # new Change created with target branch: 'for-review'
 ```
 
-## Update an existing one
+For more use cases, example, please see: [Gerrit: use cases](https://github.com/multipath-tcp/mptcp_net-next/wiki/Gerrit:-use-cases)
 
-You previously send a first version of your patch-set but you now want to update these patches:
-
-```bash
-git checkout my_branch
-git commit --amend    # or `git rebase -i <...>` as before
-git review for-review # Changes have been updated, by default the target branch is `master` if you didn't set a .gitreview file
-```
-
-## Download a change
-
-To download a change created or updated by someone else, e.g. the ID [436386](https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/436386/1):
-
-```bash
-git review -d 436386
-```
-
-## Rebase and rework at the same time
-
-If you need to rebase your work and send a new version, ideally and to help reviewers, it is better to do that in two phases not to compare two versions with two different bases:
-
-```bash
-git checkout my_branch
-
-# step 1: rebasing the work
-git rebase origin/for-review
-git review --work-in-progress  # change will be marked as WIP and "rebased"
-
-# step 2: doing extra modifications
-git commit --amend             # or `git rebase -i <...>` as before
-git review --ready             # WIP mark will be removed
-```
-
-## New patch-set on top of someone else's changes
-
-There are two cases here: either these other changes are already in our Gerrit or changes have been published somewhere else (e.g. RFC for net-next)
-
-### On top of someone else's changes already in Gerrit
-
-Simply create your new commits like you would on top of `for-review` but download the other changes first:
-
-```bash
-git review -d 436386  # instead of something like: git checkout -b my_branch for-review
-(...)                 # work here
-git commit -s         # create more commits if needed
-git review for-review # new Change created on top of Change 436386, by default the target branch is `master` if you didn't set a .gitreview file
-```
-
-### On top of other RFC changes (not in Gerrit)
-
-The easiest way is to also add these other commits in your development branch you publish in Gerrit:
-
-```bash
-git am <patch>                 # or cherry-pick or pull ...
-git commit --amend --no-edit   # to add the Change-Id for Gerrit
-(...)                 # work here
-git commit -s         # create more commits if needed
-git review for-review # new Changes created including the ones from other people
-```
-
-Note: if you have a bunch of commits where the Change-Id is missing, you can use this command:
-
-```bash
-cp .git/hooks/commit-msg /tmp
-git filter-branch -f --msg-filter 'git log -1 --pretty=%B $GIT_COMMIT > msg.txt; /tmp/commit-msg msg.txt; cat msg.txt; rm msg.txt' <LAST_COMMIT_IN_A_PUBLISHED_BRANCH>..HEAD
-```
-
-## Helpful Hints
-
-Note: it is also possible to use the `--private` mode with Gerrit
-
-## Different branches on `mptcp_net-next` repo
+# Different branches on `mptcp_net-next` repo
 
 - `master` → like multipath-tcp/mptcp's `mptcp_trunk` branch but with less features
 - `net-next` → sync of Dave's net-next
