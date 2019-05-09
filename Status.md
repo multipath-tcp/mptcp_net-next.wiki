@@ -2,13 +2,13 @@
 
 * Christoph keeps the multipath-tcp.org kernel merged with recent kernel releases as part of his maintainership role for the multipath-tcp.org project, and is refactoring parts of the MPTCP implementation to take advantage of newer kernel or TCP features and to align with upstreaming goals.
 
-* Matthieu is setting up and enhancing code review and build automation using [gerrithub.io](https://review.gerrithub.io/q/project:multipath-tcp/mptcp_net-next)
+* Matthieu is maintaining and enhancing code review and build automation using [gerrithub.io](https://review.gerrithub.io/q/project:multipath-tcp/mptcp_net-next)
 
-* Peter and Mat have published a patch set showing an MPTCP architecture with a separate socket type for the MPTCP connection and using in-kernel TCP sockets for subflows. This prototype can connect, receive, and transmit using a single-subflow IPv4 MPTCP connection. Patches are in [git](https://git.kernel.org/pub/scm/linux/kernel/git/martineau/linux.git/log/?h=mptcp-proposal) and [gerrit](https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/446474) (in gerrit, look at the "relation chain" in the upper left part of the page for the patch listing). This patch series has been through several rounds of review, with work in progress to use ULP between the subflow and ULP socket layers.
+* Ossama is updating mptcpd to match the generic netlink path management API used in mptcp_trunk
 
-* Ossama has developed a userspace path manager implementation, will be open sourced shortly.
+* Paolo is enhancing mptcp_sendmsg() to be faster, more efficient, and more robust.
 
-* Florian has contributed a kselftest implementation.
+* Peter is working on MP_JOIN support
 
 ### Future Work
 
@@ -22,6 +22,12 @@
 * documentation: Feature roadmap (initial upstream functionality, follow-on features)
 
 ### Previous Work
+
+* Peter and Mat have published a patch set showing an MPTCP architecture with a separate socket type for the MPTCP connection and using in-kernel TCP sockets for subflows. This prototype can connect, receive, and transmit using a single-subflow IPv4 MPTCP connection. Patches are in [git](https://git.kernel.org/pub/scm/linux/kernel/git/martineau/linux.git/log/?h=mptcp-proposal) and [gerrit](https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/446474) (in gerrit, look at the "relation chain" in the upper left part of the page for the patch listing). RFCv10 was the basis for the code in https://github.com/multipath-tcp/mptcp_net-next, and we are now adding fixes and new functionality as additional commits. Fixes will be squashed later on to prepare for submission to netdev.
+
+* Florian has contributed a kselftest implementation.
+
+* Ossama has developed a userspace path manager implementation: https://github.com/intel/mptcpd
 
 * Florian merged [skb extension capability](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=df5042f4c5b9326c593bf2e31ed859ebc3b4130a) in the upstream kernel.
 
@@ -38,5 +44,3 @@ functionality, but would also help integrate MPTCP. This RFC patch set was turne
 carry MPTCP metadata. This was dropped in favor of skb extensions.
 
 * Rao has published an RFC patch set based on the multipath-tcp.org MPTCP implementation and the current upstream kernel, with modifications to make the TCP implementation extensible in a way that's useful for MPTCP.
-
-
