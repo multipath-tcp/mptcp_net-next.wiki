@@ -10,6 +10,8 @@
 
 * Peter is working on MP_JOIN support
 
+* Mat is working on DATA_FIN support
+
 ### Future Work
 
 * monitoring: is a good idea with socket diag
