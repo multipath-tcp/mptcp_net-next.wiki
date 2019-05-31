@@ -81,3 +81,7 @@ Example: `sock = socket(AF_MULTIPATH, SOCK_STREAM, 0);`
 * Similar to AF_KCM, the multipath socket could be thought of as a separate socket type that makes use of TCP sockets, but not itself a direct layer on top of IP.
 * MPTCP might not need everything `inet_create()` does.
 * A BPF_CGROUP hook could rewrite `domain` to make TCP applications in a group default to MPTCP.
+
+### Other Features
+
+**Break-before-make:** Initial upstream may close the MPTCP connection when all subflows go away. Would be acceptable to implement break-before-make later if it simplifies the original code.
