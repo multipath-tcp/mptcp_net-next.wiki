@@ -14,6 +14,7 @@
 
 ### Future Work
 
+* Fallback to TCP
 * monitoring: is a good idea with socket diag
 * monitoring: is MPTCP working? → ss could answer that
 * monitoring: also an entry in /proc/net/mptcp_net/mptcp (like the mptcp.org implem)
