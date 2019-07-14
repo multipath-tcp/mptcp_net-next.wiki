@@ -1,3 +1,5 @@
+Now that the new architecture is managed in our repo, we are back to the patches sent via e-mails, with short iterations.
+
 # Why not continuing to only use e-mails?
 
 The idea of using a web service like Gerrit would be to help sharing and reviewing patches-set, especially long ones, the ones that takes time before being merged and the ones that need a lot of _back-and-forth_. That's typically what we have in this kind of projects when new "features" need to be developed. It is less needed for projects in maintenance phases (like the [current MPTCP version](https://github.com/multipath-tcp/mptcp)).
