@@ -1,4 +1,4 @@
-Now that the new architecture is managed in our repo, we are back to the patches sent via e-mails, with short iterations.
+> **Note**: Now that the new architecture code has been added in our repo, we are back to the patches sent via e-mails, with short iterations.
 
 # Why not continuing to only use e-mails?
 
