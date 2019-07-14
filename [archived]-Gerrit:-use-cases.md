@@ -1,3 +1,5 @@
+> **Note**: Now that the new architecture code has been added in our repo, we are back to the patches sent via e-mails, with short iterations.
+
 # Typical use-cases / workflow
 
 The workflow is basically the same as before but instead of using `git send-email`, `git review` will be used.
