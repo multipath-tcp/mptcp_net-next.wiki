@@ -1,3 +1,5 @@
+> **Note**: Now that the new architecture code has been added in our repo, we are back to the patches sent via e-mails, with short iterations.
+
 # With explanations:
 
 You now need to clone the Git repo with a Git Hook and optionally write a `.gitreview` file:
