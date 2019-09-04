@@ -16,6 +16,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
 
 ### Talks
 
+* Linux Plumbers Conference Networking Track (upcoming): https://linuxplumbersconf.org/event/4/contributions/435/ 
 * Netdev 0x12 (July 2018): https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel
 
 ### Resources
