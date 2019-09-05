@@ -2,15 +2,23 @@
 
 * Christoph keeps the multipath-tcp.org kernel merged with recent kernel releases as part of his maintainership role for the multipath-tcp.org project, and is refactoring parts of the MPTCP implementation to take advantage of newer kernel or TCP features and to align with upstreaming goals.
 
-* Matthieu is maintaining and enhancing code review and build automation using [gerrithub.io](https://review.gerrithub.io/q/project:multipath-tcp/mptcp_net-next)
+* Matthieu is handling patch integration with the shared topgit tree.
 
-* Ossama is updating mptcpd to match the generic netlink path management API used in mptcp_trunk
+* Ossama is preparing mptcpd for a beta release.
 
-* Paolo is enhancing mptcp_sendmsg() to be faster, more efficient, and more robust.
+* Paolo is working on multiple subflow support, MPTCP-level reassembly, and MPTCP-level retransmissions.
 
 * Peter is working on MP_JOIN support
 
 * Mat is working on DATA_FIN support
+
+* Main work items to move the prototype from a netdev RFC to a full patch submission:
+  * Update mptcp_poll to be more careful about waking up userspace
+  * Fix token refcounting
+  * Finish retransmission and multiple subflow reassembly
+  * DATA_FIN handling
+  * Shared receive window. This may be full handling or some workarounds to protect against exceeding the window expected by the peer.
+  * Lack of IPv6 might be ok for the initial patch set - will check on this
 
 ### Future Work
 
@@ -25,6 +33,14 @@
 * documentation: Feature roadmap (initial upstream functionality, follow-on features)
 
 ### Previous Work
+
+* Ossama updated mptcpd to match the generic netlink path management API used in mptcp_trunk
+
+* Matthieu set up code review and build automation using [gerrithub.io](https://review.gerrithub.io/q/project:multipath-tcp/mptcp_net-next)
+
+* Paolo enhanced mptcp_sendmsg() to be faster, more efficient, and more robust.
+
+* Published RFC patch set to netdev.
 
 * Peter and Mat have published a patch set showing an MPTCP architecture with a separate socket type for the MPTCP connection and using in-kernel TCP sockets for subflows. This prototype can connect, receive, and transmit using a single-subflow IPv4 MPTCP connection. Patches are in [git](https://git.kernel.org/pub/scm/linux/kernel/git/martineau/linux.git/log/?h=mptcp-proposal) and [gerrit](https://review.gerrithub.io/c/multipath-tcp/mptcp_net-next/+/446474) (in gerrit, look at the "relation chain" in the upper left part of the page for the patch listing). RFCv10 was the basis for the code in https://github.com/multipath-tcp/mptcp_net-next, and we are now adding fixes and new functionality as additional commits. Fixes will be squashed later on to prepare for submission to netdev.
 
