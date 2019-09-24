@@ -87,3 +87,5 @@ Example: `sock = socket(AF_MULTIPATH, SOCK_STREAM, 0);`
 **Break-before-make:** Initial upstream may close the MPTCP connection when all subflows go away. Would be acceptable to implement break-before-make later if it simplifies the original code.
 
 **TCP Fast Open:** Initial implementation may reject TFO and fall back to 3-way handshake.
+
+**Duplicate DSS in consecutive packets:** Having identical TCP options in consecutive packets allows for packet aggregation by the receiver or middleboxes.
