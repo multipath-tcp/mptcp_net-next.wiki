@@ -8,6 +8,8 @@ The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time 
 
 ### Previous Meeting Minutes
 
+**_The below links are currently broken due to a list server software update. We're aware and will update the links._**
+
 * [2019-09-26](https://lists.01.org/pipermail/mptcp/2019-September/001935.html)
 * [2019-09-19](https://lists.01.org/pipermail/mptcp/2019-September/001890.html)
 * [2019-09-12](https://lists.01.org/pipermail/mptcp/2019-September/001829.html)
