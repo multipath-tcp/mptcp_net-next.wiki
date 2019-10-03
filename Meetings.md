@@ -8,8 +8,6 @@ The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time 
 
 ### Previous Meeting Minutes
 
-**_The below links are currently broken due to a mailing list server software update. We're aware and will update the links._**
-
 * [2019-09-26](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/message/D3DH6YFAXUYN2OEIWFYTRSGUXO76FABD/)
 * [2019-09-19](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/message/EMXWJ53U4F32PUPFFUYFKMXCPD5FBSBP/)
 * [2019-09-12](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/message/KHL7UTYYZLEPU3N4NAO366I4RUFYASNJ/)
@@ -19,6 +17,9 @@ The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time 
 * [2019-08-14](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/message/TZKJUMVJQKIDUGZEPOQ3FWOR742OSLUE/)
 * [2019-08-08](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/message/BDQ66UIVPUVAISCXEXD3UKNMZODIDHSL/)
 * [2019-08-01](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/message/JG3TUYWVMA5RJJWFYM46XR5FETGZNSTQ/)
+
+**_The below links are currently broken due to a mailing list server software update. We're aware and will update the links._**
+
 * [2019-07-25](https://lists.01.org/pipermail/mptcp/2019-July/001553.html)
 * [2019-07-18](https://lists.01.org/pipermail/mptcp/2019-July/001537.html)
 * [2019-07-11](https://lists.01.org/pipermail/mptcp/2019-July/001489.html)
