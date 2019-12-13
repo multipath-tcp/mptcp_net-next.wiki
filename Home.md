@@ -2,7 +2,7 @@
 
 ### Overview
 
-The goal of this community is to add an implementation of the MPTCP protocol ([RFC 6824](https://tools.ietf.org/html/rfc6824)) to the upstream Linux kernel.
+The goal of this community is to add an implementation of the MPTCP protocol ([RFC 6824bis](https://tools.ietf.org/html/draft-ietf-mptcp-rfc6824bis)) to the upstream Linux kernel.
 
 Our basic guidelines for an upstreamable implementation are:
 
@@ -16,7 +16,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
 
 ### Talks
 
-* Linux Plumbers Conference Networking Track (upcoming): https://linuxplumbersconf.org/event/4/contributions/435/ 
+* Linux Plumbers Conference Networking Track (September 2019): https://linuxplumbersconf.org/event/4/contributions/435/ 
 * Netdev 0x12 (July 2018): https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel
 
 ### Resources
