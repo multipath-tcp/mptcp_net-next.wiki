@@ -4,10 +4,11 @@ The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time 
 
 ### Next Meeting 
 
-* [2019-12-12](https://annuel2.framapad.org/p/mptcp_upstreaming_20191212)
+* [2019-12-19](https://annuel2.framapad.org/p/mptcp_upstreaming_20191219)
 
 ### Previous Meeting Minutes
 
+* [2019-12-12](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/7WSQC2X7SZUXUUPEN4NQMEFB25BSGLDU/)
 * [2019-12-05](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/C3IVM27I5CYKUY2SQPNIF24AF4TACJLF/)
 * [2019-12-02](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/4VYXCI5PDFBOTPETGHVOV7GEGKIWZZQS/)
 * [2019-11-21](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/TLYOJ2XOEIMDSDFCOOGYQUIPC6CLOCIB/)
