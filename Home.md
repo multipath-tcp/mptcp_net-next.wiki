@@ -22,6 +22,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
 ### Resources
 
 * Mailing list: https://lists.01.org/postorius/lists/mptcp.lists.01.org/
+  * Anyone may view the [archives](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/) and post to mptcp@lists.01.org
 * Repositories: https://github.com/multipath-tcp/mptcp_net-next.git, see the different [[Git Branches]]
 * [[Design]]
 * [[Status]]
