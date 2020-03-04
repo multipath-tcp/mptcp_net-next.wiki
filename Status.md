@@ -1,24 +1,21 @@
 ### Ongoing Work
 
-* Christoph keeps the multipath-tcp.org kernel merged with recent kernel releases as part of his maintainership role for the multipath-tcp.org project, and is refactoring parts of the MPTCP implementation to take advantage of newer kernel or TCP features and to align with upstreaming goals.
+* Matthieu is handling pre-netdev-list patch integration with the shared topgit tree.
 
-* Matthieu is handling patch integration with the shared topgit tree.
+* Ossama is continuing mptcpd development.
 
-* Ossama is preparing mptcpd for a beta release.
+* Paolo is working on path manager functionality.
 
-* Paolo is working on multiple subflow support, MPTCP-level reassembly, and MPTCP-level retransmissions.
-
-* Peter is working on MP_JOIN support
+* Peter is working on MPTCPv1 ADD_ADDR changes
 
 * Mat is working on DATA_FIN support
 
-* Main work items to move the prototype from a netdev RFC to a full patch submission:
-  * Update mptcp_poll to be more careful about waking up userspace
-  * Fix token refcounting
-  * Finish retransmission and multiple subflow reassembly
+* Main items for v5.7 multiple-subflow functionality:
+  * Path manager
   * DATA_FIN handling
   * Shared receive window. This may be full handling or some workarounds to protect against exceeding the window expected by the peer.
-  * Lack of IPv6 might be ok for the initial patch set - will check on this
+
+* Matthieu and Christoph keep the multipath-tcp.org kernel merged with recent stable kernel releases as part of their maintainer roles for the multipath-tcp.org project.
 
 ### Future Work
 
@@ -26,13 +23,22 @@
 * monitoring: is a good idea with socket diag
 * monitoring: is MPTCP working? → ss could answer that
 * monitoring: also an entry in /proc/net/mptcp_net/mptcp (like the mptcp.org implem)
-* tests with kselftests + packetdrill
 * scheduling (via eBPF)
 * path-management (via Netlink)
-* prototype features: multiple subflows (MP_JOIN), DATA_FIN, coupled receive windows, IPv6
 * documentation: Feature roadmap (initial upstream functionality, follow-on features)
+* consolidate token trees?
 
 ### Previous Work
+
+* Community collaborated to merge single-subflow MPTCP for Linux v5.6
+
+* Florian contributed kselftests
+
+* Paolo worked on multiple subflow support, MPTCP-level reassembly, and MPTCP-level retransmissions.
+
+* Ossama released an [mptcpd beta](https://github.com/intel/mptcpd/releases/tag/v0.3)
+
+* Peter developed initial MP_JOIN support
 
 * Ossama updated mptcpd to match the generic netlink path management API used in mptcp_trunk
 
