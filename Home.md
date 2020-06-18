@@ -19,6 +19,32 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
 * Linux Plumbers Conference Networking Track (September 2019): https://linuxplumbersconf.org/event/4/contributions/435/ 
 * Netdev 0x12 (July 2018): https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel
 
+## ChangeLog
+
+* v5.6:
+  * Prerequisites: modifications in TCP and Socket API
+  * Single subflow & RFC8684 support
+  * Selftests for single subflow
+* v5.7:
+  * Multiple subflows: one subflow is used at a time
+  * Path management: global, controlled via Netlink
+  * MIB counters
+  * Subflow context exposed via inet_diag
+  * Selftests for multiple-subflow operation
+  * Selftests for the Netlink path manager interface
+  * Bug-fix
+* v5.8:
+  * Shared receive window across multiple subflows
+  * A few optimisations
+  * Bug-fix
+* v5.9:
+  * Token refactoring
+  * KUnit tests
+  * Receive buffer auto-tuning
+  * `<TO CONTINUE>`
+  * Bug-fix
+
+
 ## Resources
 
 * Mailing list: https://lists.01.org/postorius/lists/mptcp.lists.01.org/
