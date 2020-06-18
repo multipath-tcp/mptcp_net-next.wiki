@@ -1,6 +1,6 @@
 # Linux MPTCP Upstream Project
 
-### Overview
+## Overview
 
 The goal of this community is to add an implementation of the MPTCP protocol ([RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) to the upstream Linux kernel.
 
@@ -14,12 +14,12 @@ Our basic guidelines for an upstreamable implementation are:
 
 The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled kernel available, however it was developed with different requirements in mind and is not upstreamable as-is.
 
-### Talks
+## Talks
 
 * Linux Plumbers Conference Networking Track (September 2019): https://linuxplumbersconf.org/event/4/contributions/435/ 
 * Netdev 0x12 (July 2018): https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel
 
-### Resources
+## Resources
 
 * Mailing list: https://lists.01.org/postorius/lists/mptcp.lists.01.org/
   * Anyone may view the [archives](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/) and post to mptcp@lists.01.org
