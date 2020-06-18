@@ -2,7 +2,7 @@
 
 ### Overview
 
-The goal of this community is to add an implementation of the MPTCP protocol ([RFC 6824bis](https://tools.ietf.org/html/draft-ietf-mptcp-rfc6824bis)) to the upstream Linux kernel.
+The goal of this community is to add an implementation of the MPTCP protocol ([RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) to the upstream Linux kernel.
 
 Our basic guidelines for an upstreamable implementation are:
 
