@@ -1,13 +1,14 @@
 ### Schedule
 
-The MPTCP upstreaming community usually meets each Thursday at 9am Pacific Time / 6pm Central European Time (generally 16:00 UTC during summer/daylight time, and 17:00 UTC during standard time).
+The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during summer/daylight time, and 16:00 UTC during standard time.
 
 ### Next Meeting 
 
-* [2020-07-16](https://annuel2.framapad.org/p/mptcp_upstreaming_20200716)
+* [2020-07-23](https://annuel2.framapad.org/p/mptcp_upstreaming_20200723)
 
 ### Previous Meeting Minutes
 
+* [2020-07-16](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/LDTFHYYDFCRGTJAPQMLOD3E7MMRWYEBP/)
 * [2020-07-09](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/C7CDGL2TDSV2HMN2KNQE7MF3CIPJWAOV/)
 * [2020-07-02](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/XLAW7ZKB7Z3CVKBQZH5MLZEWTZ5E7XI4/)
 * [2020-06-25](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/2LHIB55SWC2SGEKASWITVO7ZEXZJDKUT/)
