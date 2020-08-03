@@ -41,9 +41,13 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
   * Token refactoring
   * KUnit tests
   * Receive buffer auto-tuning
-  * diag features (
-  * `<TO CONTINUE>`
+  * diag features (list MPTCP connections using `ss`)
+  * Full DATA FIN support
+  * MPTCP SYN Cookie support
+  * A few optimisations
   * Bug-fix
+* v5.10:
+  * `<TO CONTINUE>`
 
 
 ## Resources
