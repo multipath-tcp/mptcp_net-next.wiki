@@ -41,6 +41,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled
   * Token refactoring
   * KUnit tests
   * Receive buffer auto-tuning
+  * diag features (
   * `<TO CONTINUE>`
   * Bug-fix
 
