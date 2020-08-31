@@ -2,9 +2,9 @@
 
 ## Overview
 
-The goal of this community is to add an implementation of the MPTCP protocol ([RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) to the upstream Linux kernel.
+The goal of this community is to develop and improve the MPTCP protocol ([RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) in the upstream Linux kernel.
 
-Our basic guidelines for an upstreamable implementation are:
+Our basic guidelines for the upstream implementation are:
 
 * TCP complexity can't increase. It's already a complex, performance-sensitive piece of software that every Linux user depends on. Intrusive changes have a risk of creating bugs or changing operation of the stack in unexpected ways.
 
@@ -12,7 +12,7 @@ Our basic guidelines for an upstreamable implementation are:
 
 * An additional protocol like MPTCP should be opt-in, so users of regular TCP continue to get the same type of connection and performance unless MPTCP is requested.
 
-The [Linux MultiPath TCP Project](https://multipath-tcp.org) has a MPTCP-enabled kernel available, however it was developed with different requirements in mind and is not upstreamable as-is.
+The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-enabled kernel available, however it was developed with different requirements in mind and was not upstreamable as-is.
 
 ## Talks and Articles
 
