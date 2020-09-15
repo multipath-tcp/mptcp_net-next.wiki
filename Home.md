@@ -77,11 +77,11 @@ There are two different but active Linux kernel projects related MPTCP:
   * This version is used for the server behind http://multipath-tcp.org/
   * MPTCPv0 spec is supported
   * MPTCPv1 spec support is available in the development branch
-* upstream:
+* upstream: (here)
   * URL: https://github.com/multipath-tcp/mptcp_net-next
   * Available since v5.6 in the official Linux kernel (if enabled in the kernel config)
   * It is a new implementation designed to fit with upstream standards.
-  * The work is ongoing, please see the [[#ChangeLog]] section above to see what is supported
+  * The work is ongoing, please see the [[ChangeLog|Home#ChangeLog]] section above to see what is supported
   * Only MPTCPv1 is supported
 
 ## MPTCPv0 vs MPTCPv1
