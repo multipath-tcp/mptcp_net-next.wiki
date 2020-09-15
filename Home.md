@@ -49,7 +49,11 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * A few optimisations
   * Bug-fix
 * v5.10:
-  * `<TO CONTINUE>`
+  * Multiple xmit: possibility to send data over multiple subflows
+  * ADD_ADDR support with echo-bit
+  * REMOVE_ADDR support
+  * A few optimisations
+  * Bug-fix
 
 
 ## Resources
@@ -64,3 +68,31 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 * [[Meetings]] (with the Roadmap)
 
 ## Upstream vs out-of-tree implementations
+
+There are two different but active Linux kernel projects related MPTCP:
+* out-of-tree:
+  * URL: https://github.com/multipath-tcp/mptcp
+  * It cannot be "upstreamed" to the official Linux kernel as it: there are too many modifications in the TCP stack.
+  * It is designed to have very good performances with MPTCP but it has an impact on normal TCP and the maintenance is harder.
+  * This version is used for the server behind http://multipath-tcp.org/
+  * MPTCPv0 spec is supported
+  * MPTCPv1 spec support is available in the development branch
+* upstream:
+  * URL: https://github.com/multipath-tcp/mptcp_net-next
+  * Available since v5.6 in the official Linux kernel (if enabled in the kernel config)
+  * It is a new implementation designed to fit with upstream standards.
+  * The work is ongoing, please see the [[#ChangeLog]] section above to see what is supported
+  * Only MPTCPv1 is supported
+
+## MPTCPv0 vs MPTCPv1
+
+For the moment, there are also different versions of the specs:
+
+* MPTCPv0:
+  * URL: https://www.rfc-editor.org/rfc/rfc6824.html
+  * Supported by the out-of-tree implementation but not the upstream one.
+* MPTCPv1:
+  * URL: https://www.rfc-editor.org/rfc/rfc8684.html
+  * Supported by the upstream version. In development on the out-of-tree version.
+
+MPTCPv1 has significant changes that make it incompatible with v0. By design, the upstream version is not compatible with MPTCPv0. That is why `curl http://multipath-tcp.org/` will always say you don't support MPTCP(v0).
