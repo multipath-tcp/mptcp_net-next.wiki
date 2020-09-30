@@ -8,7 +8,7 @@ The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during 
 
 ### Previous Meeting Minutes
 
-* [2020-09-24](TODO)
+* [2020-09-24](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/BVPGSB5OBCMC3HUD5TFNE2RAE64FPD2K/)
 * [2020-09-17](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/CJSQNSAKKIBJO7EJBD3ZM6LVV2T2AFJP/)
 * [2020-09-10](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/5THQACUSFX3VR32OHZDIF7FKGMHSEBKI/)
 * [2020-09-03](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/ALY6TIZK7Y6NQIPJZFJMGMUES2NXE5TA/)
