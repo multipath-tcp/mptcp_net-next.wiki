@@ -61,6 +61,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * ADD_ADDR v6 support (to send)
   * ADD_ADDR port support (to send)
   * FAST_CLOSE support (to send)
+  * MP_PRIO support (to send)
   * A few optimisations
   * Bug-fix
 
