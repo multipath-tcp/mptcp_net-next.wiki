@@ -54,6 +54,12 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * REMOVE_ADDR support
   * A few optimisations
   * Bug-fix
+* v5.11:
+  * Refines receive buffer autotuning
+  * Improves GRO and RX coalescing with MPTCP skbs
+  * Improve multiple xmit streams support
+  * A few optimisations
+  * Bug-fix
 
 
 ## Resources
