@@ -58,10 +58,11 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Refines receive buffer autotuning
   * Improves GRO and RX coalescing with MPTCP skbs
   * Improve multiple xmit streams support
-  * ADD_ADDR v6 support (to send)
-  * ADD_ADDR port support (to send)
-  * FAST_CLOSE support (to send)
+  * MP_ADD_ADDR v6 support (to send)
+  * MP_ADD_ADDR port support (to send)
+  * MP_FAST_CLOSE support (to send)
   * MP_PRIO support (to send)
+  * MP_TCPRST support (to send)
   * A few optimisations
   * Bug-fix
 
