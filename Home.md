@@ -110,3 +110,14 @@ For the moment, there are also different versions of the specs:
   * Supported by the upstream version. In development on the out-of-tree version.
 
 MPTCPv1 has significant changes that make it incompatible with v0. By design, the upstream version is not compatible with MPTCPv0. That is why `curl http://multipath-tcp.org/` will always say you don't support MPTCP(v0).
+
+## `curl http://multipath-tcp.org` is reporting I don't have MPTCP supported
+
+```bash
+$ curl http://multipath-tcp.org
+Nay, Nay, Nay, your have an old computer that does not speak MPTCP. Shame on you!
+```
+
+Please see the above sections for more details but the server behind http://multipath-tcp.org is using the out-of-tree the implementation with MPTCPv0 only. It is then not compatible with MPTCPv1 and reporting the error.
+
+It is planned to have a public MPTCP server with the upstream kernel but it is not ready yet.
