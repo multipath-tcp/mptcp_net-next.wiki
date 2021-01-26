@@ -81,6 +81,21 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 * [[Status]]
 * [[Meetings]] (with the Roadmap)
 
+
+## How to use MPTCP?
+
+Here is a checklist:
+
+- [ ] Use a "recent" kernel with MPTCP support (`grep MPTCP /boot/config-<version>`)
+- [ ] Make sure it has not been disabled: `sysctl net.mptcp.enabled`
+- [ ] You app should create socket with `IPPROTO_MPTCP` proto (`socket(AF_INET, SOCK_STREAM, IPPROTO_MPTCP);`). There are workarounds ([1](https://github.com/pabeni/mptcp-tools/tree/master/use_mptcp) - [2](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/)) for legacy apps
+- [ ] Configure the routing rules to use multiple subflows from multiple interfaces: [Configure Routing](http://multipath-tcp.org/pmwiki.php/Users/ConfigureRouting)
+- [ ] Configure the path manager using `ip mptcp` or [mptcpd](https://github.com/intel/mptcpd)
+
+Please also *DO NOT* use multipath-tcp.org nor amiusingmptcp.de to check that you have MPTCP working: these services only support the v0 of the protocol while the upstream version only support the v1 and the two are not compatible.
+Please use tools like `tcpdump` and `wireshark` or check counters with `nstat` or directly in `/proc/net/netstat`.
+
+
 ## Upstream vs out-of-tree implementations
 
 There are two different but active Linux kernel projects related MPTCP:
