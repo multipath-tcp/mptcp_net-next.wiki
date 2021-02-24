@@ -1,34 +1,28 @@
-### Ongoing Work
+# Current status
 
-* Matthieu is handling pre-netdev-list patch integration with the shared topgit tree.
+This page will likely no longer be updated. Instead, we provide some links to let you have a look at right place to get the current status.
 
-* Ossama is continuing mptcpd development.
+## Ongoing Work
 
-* Paolo is working on path manager functionality.
+Please look at [MPTCP Next Github Project](https://github.com/multipath-tcp/mptcp_net-next/projects) to see what is planned for the next version.
 
-* Peter is working on MPTCPv1 ADD_ADDR changes
+When Linus is working on stabilising version X, we are working on providing fixes for this version X (and older ones) and features for version X + 1 (and sometimes "X + 2" depending on the state and when we are).
 
-* Mat is working on DATA_FIN support
+## Future Work
 
-* Main items for v5.7 multiple-subflow functionality:
-  * Path manager
-  * DATA_FIN handling
-  * Shared receive window. This may be full handling or some workarounds to protect against exceeding the window expected by the peer.
+A list of ideas is available on this [Github Project](https://github.com/multipath-tcp/mptcp_net-next/projects/4).
 
-* Matthieu and Christoph keep the multipath-tcp.org kernel merged with recent stable kernel releases as part of their maintainer roles for the multipath-tcp.org project.
+## Previous Work
 
-### Future Work
+A summary is maintained on the main wiki page: [ChangeLog](https://github.com/multipath-tcp/mptcp_net-next/wiki#changelog).
 
-* Fallback to TCP
-* monitoring: is a good idea with socket diag
-* monitoring: is MPTCP working? → ss could answer that
-* monitoring: also an entry in /proc/net/mptcp_net/mptcp (like the mptcp.org implem)
-* scheduling (via eBPF)
-* path-management (via Netlink)
-* documentation: Feature roadmap (initial upstream functionality, follow-on features)
-* consolidate token trees?
 
-### Previous Work
+***
+
+
+# Archive
+
+This list was maintained up to March 2020 and got confined at that too. This corresponds to what was needed to provide a base and having it included in the Linux kernel.
 
 * Community collaborated to merge single-subflow MPTCP for Linux v5.6
 
