@@ -77,7 +77,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 * Repositories: https://github.com/multipath-tcp/mptcp_net-next.git, see the different [[Git Branches]]
 * Issues are logged on [Github](https://github.com/multipath-tcp/mptcp_net-next/issues)
 * IRC: `#MPTCPUpstream` on freenode.net
-* [[Design]]
+* [[Patchwork]]
 * [[Status]]
 * [[Meetings]] (with the Roadmap)
 
