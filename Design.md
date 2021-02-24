@@ -1,3 +1,12 @@
+# Initial Design
+
+This corresponds to the **initial** design, when we were looking at a limited feature set for initial upstreaming.
+
+> **!! This is then probably outdated. !!**
+
+***
+
+
 ### Proposed Overall Guidelines
 
 * MPTCP is used when requested by the application, either through an IPPROTO_MPTCP parameter to socket() or by using the new ULP (Upper Layer Protocol) capability.
