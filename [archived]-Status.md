@@ -1,4 +1,4 @@
-This list was maintained up to March 2020 and got confined at that too. This corresponds to what was needed to provide a base and having it included in the Linux kernel.
+**This list was maintained up to March 2020 and got confined at that too.** This corresponds to what was needed to provide a base and having it included in the Linux kernel.
 
 * Community collaborated to merge single-subflow MPTCP for Linux v5.6
 
