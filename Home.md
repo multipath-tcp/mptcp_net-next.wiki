@@ -23,11 +23,11 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 
 ## ChangeLog
 
-* v5.6:
+* **v5.6**: _Create MPTCPv1 sockets with a single subflow_
   * Prerequisites: modifications in TCP and Socket API
   * Single subflow & RFC8684 support
   * Selftests for single subflow
-* v5.7:
+* **v5.7**: _Create multiple subflows but use them one at a time and get stats_
   * Multiple subflows: one subflow is used at a time
   * Path management: global, controlled via Netlink
   * MIB counters
@@ -35,11 +35,11 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Selftests for multiple-subflow operation
   * Selftests for the Netlink path manager interface
   * Bug-fix
-* v5.8:
+* **v5.8**: _Stabilisation and support more MPTCPv1 spec_
   * Shared receive window across multiple subflows
   * A few optimisations
   * Bug-fix
-* v5.9:
+* **v5.9**: _Stabilisation and support more MPTCPv1 spec_
   * Token refactoring
   * KUnit tests
   * Receive buffer auto-tuning
@@ -48,13 +48,13 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * MPTCP SYN Cookie support
   * A few optimisations
   * Bug-fix
-* v5.10:
+* **v5.10**: _Send over multiple subflows at the same time and support more MPTCPv1 spec_
   * Multiple xmit: possibility to send data over multiple subflows
   * ADD_ADDR support with echo-bit
   * REMOVE_ADDR support
   * A few optimisations
   * Bug-fix
-* v5.11:
+* **v5.11**: _Performances and support more MPTCPv1 spec_
   * Refines receive buffer autotuning
   * Improves GRO and RX coalescing with MPTCP skbs
   * Improve multiple xmit streams support
@@ -63,7 +63,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Incoming MP_FAST_CLOSE support
   * A few optimisations
   * Bug-fix
-* v5.12:
+* **v5.12**: _Good performances, PM events and support more MPTCPv1 spec_
   * Accepting MP_JOIN to another port (after having sent an ADD_ADDR with this port) support
   * MP_PRIO support
   * Per connection netlink PM events
@@ -72,7 +72,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Performances improvement
   * A few optimisations
   * Bug-fix
-* v5.13:
+* **v5.13**: _TODO_
   * Outgoing MP_FAST_CLOSE support (to finish and send)
   * MP_TCPRST support (to finish and send)
   * WIP
