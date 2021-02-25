@@ -59,15 +59,23 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Improves GRO and RX coalescing with MPTCP skbs
   * Improve multiple xmit streams support
   * MP_ADD_ADDR v6 support
-  * MP_ADD_ADDR port support
+  * Sending MP_ADD_ADDR port support
   * Incoming MP_FAST_CLOSE support
   * A few optimisations
   * Bug-fix
 * v5.12:
+  * Accepting MP_JOIN to another port (after having sent an ADD_ADDR with this port) support
   * MP_PRIO support
+  * Per connection netlink PM events
+  * "Delegated actions" framework to improve communications between MPTCP socket and subflows
+  * Support IPv4-mapped in IPv6 for additional subflows
+  * Performances improvement
+  * A few optimisations
+  * Bug-fix
+* v5.13:
   * Outgoing MP_FAST_CLOSE support (to finish and send)
   * MP_TCPRST support (to finish and send)
-  * Per connection netlink PM (to finish and send)
+  * WIP
 
 
 ## Resources
