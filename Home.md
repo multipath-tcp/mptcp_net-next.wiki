@@ -80,8 +80,8 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 
 ## Resources
 
-* Mailing list: https://lists.01.org/postorius/lists/mptcp.lists.01.org/
-  * Anyone may view the [archives](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/) and post to mptcp@lists.01.org
+* Mailing list: mptcp@lists.linux.dev
+  * Anyone may view the [archives](https://lore.kernel.org/mptcp)
 * Repositories: https://github.com/multipath-tcp/mptcp_net-next.git, see the different [[Git Branches]]
 * Issues are logged on [Github](https://github.com/multipath-tcp/mptcp_net-next/issues)
 * IRC: `#MPTCPUpstream` on freenode.net
