@@ -4,13 +4,16 @@ The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during 
 
 ### Next Meeting
 
-* [2021-04-08](https://annuel2.framapad.org/p/mptcp_upstreaming_20210408)
+* [2021-04-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20210415)
 
 ### Previous Meeting Minutes
-All meeting minutes are also [available on lore.kernel.org](https://lore.kernel.org/mptcp/?q=s%3Amom+-s%3Are)
 
+* [2021-04-08](https://lore.kernel.org/mptcp/050482ae-aed1-6c0d-8955-586483df3ce0@tessares.net/T/#u)
 * [2021-04-01](https://lore.kernel.org/mptcp/c82ad526-4572-8a5a-5f42-e27cf70e8e25@tessares.net/T/#u)
 * [2021-03-25](https://lore.kernel.org/mptcp/0eaca071-7b8e-e8fc-9409-7d43a6d56978@tessares.net/T/#u)
+
+All meeting minutes below are also [available on lore.kernel.org](https://lore.kernel.org/mptcp/?q=s%3Amom+-s%3Are)
+
 * [2021-03-18](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/MMN5DQMCE36N4SZ6YDXXVG53ZGFZVH7Z/)
 * [2021-03-11](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/TTT55WK6QKWN2KSS3D33VWSWYNBKEI5I/)
 * [2021-03-04](https://lists.01.org/hyperkitty/list/mptcp@lists.01.org/thread/MPSKEQ4CMLQIEMG2NWVI3FC6D7GECWWN/)
