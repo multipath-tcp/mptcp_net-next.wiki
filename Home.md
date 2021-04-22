@@ -144,3 +144,14 @@ Nay, Nay, Nay, your have an old computer that does not speak MPTCP. Shame on you
 Please see the above sections for more details but the server behind http://multipath-tcp.org is using the out-of-tree the implementation with MPTCPv0 only. It is then not compatible with MPTCPv1 and reporting the error.
 
 It is planned to have a public MPTCP server with the upstream kernel but it is not ready yet.
+
+## Kernel Development environment
+
+The Docker image used by the public CIs can be used to create a basic kernel dev environment.
+
+Download the kernel source code and then run these two commands to download the latest Docker image and run it:
+
+```bash
+$ docker pull mptcp/mptcp-upstream-virtme-docker:latest
+$ docker run -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it mptcp/mptcp-upstream-virtme-docker:latest <manual-normal | manual-debug | auto-normal | auto-debug | auto-all>
+```
