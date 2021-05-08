@@ -155,3 +155,5 @@ Download the kernel source code and then run these two commands to download the 
 $ docker pull mptcp/mptcp-upstream-virtme-docker:latest
 $ docker run -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it mptcp/mptcp-upstream-virtme-docker:latest <manual-normal | manual-debug | auto-normal | auto-debug | auto-all>
 ```
+
+For more details: https://github.com/multipath-tcp/mptcp-upstream-virtme-docker
