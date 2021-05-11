@@ -73,8 +73,24 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * A few optimisations
   * Bug-fix
 * **v5.13**: _TODO_
-  * Outgoing MP_FAST_CLOSE support (to finish and send)
-  * MP_TCPRST support (to finish and send)
+  * Outgoing MP_FAST_CLOSE support
+  * MP_TCPRST support
+  * RM_ADDR: addresses' list support
+  * Switch to next available address when a subflow creation fails
+  * Support removing subflows with ID 0
+  * New MIB counters (active MPC, token creation fallback)
+  * socket options:
+    * only admit explicitly supported ones
+    * support new ones: SO_KEEPALIVE, SO_PRIORITY, SO_RCV/SNDBUFF, SO_BINDTODEVICE/IFINDEX, SO_LINGER, SO_MARK, SO_INCOMING_CPU, SO_DEBUG, TCP_CONGESTION and TCP_INFO
+  * debug: new tracepoints support
+  * Retransmit DATA_FIN support
+  * MSG_TRUNC and MSG_PEEK support
+  * Bug-fix
+* **v5.14**: _TODO_
+  * Checksum support
+  * MP_FAIL support
+  * MP_CAPABLE C flag support
+  * cmsg support
   * WIP
 
 
