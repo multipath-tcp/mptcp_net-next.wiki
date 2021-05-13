@@ -104,6 +104,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 * IRC: `#MPTCPUpstream` on freenode.net
 * [[Patchwork]]
 * [[Status]]
+* [[Testing]]
 * [[Meetings]] (with the Roadmap)
 
 
