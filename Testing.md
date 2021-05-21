@@ -165,5 +165,5 @@ The MPTCP project has a [MPTCP fork of packetdrill](https://github.com/multipath
 
 ```bash
 $ cd $PACKETDRILL_WORKING_DIR/gtests/net
-$ sudo ./packetdrill/run_all.py -S -v -L -l mptcp/
+$ sudo ./packetdrill/run_all.py -vslS mptcp/
 ```
