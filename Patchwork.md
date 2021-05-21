@@ -1,4 +1,4 @@
-We use patchwork to manage the different patches sent on the mailing list: https://patchwork.ozlabs.org/project/mptcp/
+We use patchwork to manage the different patches sent on the mailing list: https://patchwork.kernel.org/project/mptcp/
 
 Status
 ======
