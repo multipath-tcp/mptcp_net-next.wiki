@@ -103,9 +103,11 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 * Issues are logged on [Github](https://github.com/multipath-tcp/mptcp_net-next/issues)
 * IRC: `#MPTCPUpstream` on freenode.net
 * [[Patchwork]]
-* [[Status]]
+* [[Status]] (with the Roadmap)
 * [[Testing]]
-* [[Meetings]] (with the Roadmap)
+* [[Meetings]]
+* [[CI]]
+* [[Patch prefixes]]
 
 
 ## How to use MPTCP?
