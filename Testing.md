@@ -19,6 +19,8 @@ $ sudo ./mptcp_join.sh
 $ sudo ... # and so on for each .sh file in that directory
 ```
 
+Note that a docker image can be used to prepare a dev environment ready to run tests and more. For more details, see [here](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker).
+
 ## syzkaller
 
 [syzkaller](https://github.com/google/syzkaller/) is a kernel fuzzing tool for Linux and other kernels. Refer to the [syzkaller Linux setup instructions](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md). If you are using a recent version of golang, the install may work better if you first `export GO111MODULE=off`.
@@ -167,3 +169,5 @@ The MPTCP project has a [MPTCP fork of packetdrill](https://github.com/multipath
 $ cd $PACKETDRILL_WORKING_DIR/gtests/net
 $ sudo ./packetdrill/run_all.py -vslS mptcp/
 ```
+
+Note that a docker image can be used to prepare a dev environment ready to run tests and more. For more details, see [here](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker).
