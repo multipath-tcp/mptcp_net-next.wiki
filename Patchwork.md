@@ -3,7 +3,7 @@ We use patchwork to manage the different patches sent on the mailing list: https
 Status
 ======
 
-- New → Waiting for review from anybody
+- New → Waiting for reviews from anybody
 - Under review → In review or waiting for precisions
 - Accepted → Applied in our tree
 - Rejected → We don't want that
@@ -15,7 +15,7 @@ Status
 - Deferred → Handled by others, typically netdev maintainers (best to check the exact status elsewhere)
 - Mainlined → Handled by others and applied in another tree (if we don't forget to change the status)
 - Queued → Waiting to be applied in our tree
-- Needs ACK → Waiting for review a long time or for someone specific
+- Needs ACK → Waiting for reviews a "long time" (at least since the last weekly meeting) or for someone specific
 
 Archive
 =======
