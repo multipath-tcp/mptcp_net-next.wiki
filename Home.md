@@ -101,7 +101,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Anyone may view the [archives](https://lore.kernel.org/mptcp)
 * Repositories: https://github.com/multipath-tcp/mptcp_net-next.git, see the different [[Git Branches]]
 * Issues are logged on [Github](https://github.com/multipath-tcp/mptcp_net-next/issues)
-* IRC: `#mptcp` on irc.libera.chat. Fro more details about sub-channels: [[IRC]]
+* IRC: `#mptcp` on irc.libera.chat. For more details about sub-channels: [[IRC]]
 * [[Patchwork]]
 * [[Status]] (with the Roadmap)
 * [[Testing]]
