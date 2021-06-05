@@ -1,4 +1,4 @@
-Like many others, we noticed Freenode network has changed and for various reasons, we decided to move as well to Libera.
+Like many others, we noticed Freenode network has changed. For various reasons, in June 2021, we decided to move to Libera.
 
 Find us on `#mptcp` channel on `irc.libera.chat:6697`.
 
