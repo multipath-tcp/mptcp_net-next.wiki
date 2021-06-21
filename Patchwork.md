@@ -8,7 +8,7 @@ Status
 - `Accepted` → Applied in our tree
 - `Rejected` → We don't want that
 - `RFC` → RFC, more to park this for later
-- `Not applicable` → To be rebased
+- `Not applicable` → Not related to MPTCP, e.g. patches sent to net-next and our ML is CC just for one patch
 - `Changes requested` → We need a new version
 - `Awaiting Upstream` → A patch that is not for our tree, e.g. for iproute2
 - `Superseded` → Replaced by a new version
