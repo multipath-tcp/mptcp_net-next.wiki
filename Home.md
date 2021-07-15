@@ -87,11 +87,15 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * MSG_TRUNC and MSG_PEEK support
   * A few optimisations/cleanup
   * Bug-fix
-* **v5.14**: _TODO_
+* **v5.14**: _Supporting more options and items from the protocol_
   * Checksum support
-  * MP_FAIL support
   * MP_CAPABLE C flag support
-  * cmsg support
+  * Receive path cmsg support (e.g. timestamp)
+  * MIB counters for invalid mapping
+  * A few optimisations/cleanup (that might affect perfs)
+  * Bug-fix
+* **v5.15**: _TODO_
+  * MP_FAIL support
   * WIP
 
 
