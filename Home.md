@@ -144,6 +144,7 @@ There are two different but active Linux kernel projects related MPTCP:
   * It is a new implementation designed to fit with upstream standards.
   * The work is ongoing, please see the [[ChangeLog|Home#ChangeLog]] section above to see what is supported
   * Only MPTCPv1 is supported
+  * Note: RHEL8 has MPTCP support based on this upstream implementation.
 
 ## MPTCPv0 vs MPTCPv1
 
@@ -154,7 +155,7 @@ For the moment, there are also different versions of the specs:
   * Supported by the out-of-tree implementation but not the upstream one.
 * MPTCPv1:
   * URL: https://www.rfc-editor.org/rfc/rfc8684.html
-  * Supported by the upstream version. In development on the out-of-tree version.
+  * Supported by the upstream version. Supported from the v0.96 version on the out-of-tree kernel.
 
 MPTCPv1 has significant changes that make it incompatible with v0. By design, the upstream version is not compatible with MPTCPv0. That is why `curl http://multipath-tcp.org/` will always say you don't support MPTCP(v0).
 
