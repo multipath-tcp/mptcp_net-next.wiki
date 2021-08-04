@@ -137,7 +137,7 @@ There are two different but active Linux kernel projects related MPTCP:
   * It is designed to have very good performances with MPTCP but it has an impact on normal TCP and the maintenance is harder.
   * This version is used for the server behind http://multipath-tcp.org/
   * MPTCPv0 spec is supported
-  * MPTCPv1 spec support is available in the development branch
+  * MPTCPv1 spec support is available from the v0.96 version
 * upstream: (here)
   * URL: https://github.com/multipath-tcp/mptcp_net-next
   * Available since v5.6 in the official Linux kernel (if enabled in the kernel config)
