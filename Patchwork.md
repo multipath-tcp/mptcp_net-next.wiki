@@ -10,7 +10,7 @@ These status are set for patches that have to land in our tree first. These are 
 Once applied, MPTCP maintainers -- usually Mat -- will send them to netdev ML.
 
 - `New` → Waiting for reviews from anybody (or status needs to be updated)
-- `Under review` → In review by one of our team member or waiting for precisions
+- `Under review` → In review by one of our team member or waiting for clarification
 - `Accepted` → Applied in our tree
 - `Rejected` → Related to MPTCP but this patch was not going in the right direction
 - `RFC` → RFC, more to park this for later
