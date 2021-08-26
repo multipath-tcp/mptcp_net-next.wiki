@@ -9,7 +9,7 @@ The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during 
 
 ### Previous Meeting Minutes
 
-* [2021-08-26](
+* [2021-08-26](https://lore.kernel.org/mptcp/4723f4cc-c9f8-26c6-9f26-35f6c2ef2975@tessares.net/T/#u)
 * [2021-08-19](https://lore.kernel.org/mptcp/2031ff56-656e-8477-915f-768fa3e1d21d@tessares.net/T/#u)
 * [2021-08-12](https://lore.kernel.org/mptcp/cb4c9dde-bac7-2c21-b6ec-f1710c8eeccc@tessares.net/T/#u)
 * [2021-08-05](https://lore.kernel.org/mptcp/a3a0bf7d-3647-a5ed-e3a8-43bf09a48831@tessares.net/T/#u)
