@@ -95,7 +95,11 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * A few optimisations/cleanup (that might affect perfs)
   * Bug-fix
 * **v5.15**: _TODO_
-  * MP_FAIL support
+  * Partial MP_FAIL support
+  * Packet scheduler improvements (especially with backup subflows)
+  * Full mesh path management
+  * Refactoring of ADD_ADDR and ECHO handling
+  * Memory and execution optimization of option header transmit and receive
   * WIP
 
 
