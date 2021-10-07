@@ -25,7 +25,7 @@ Patches for other trees
 
 Some patches are sent for inclusion in another tree but MPTCP ML is in CC. Typically, once accepted in our tree, patches are sent to netdev and our ML is in CC.
 
-- `Deferred` → Handled by others, typically netdev maintainers (best to check the exact status elsewhere)
+- `Deferred` / `Handled Elsewhere` → Handled by others, typically netdev maintainers (best to check the exact status elsewhere)
 - `Mainlined` → Handled by others and applied in another tree (if we don't forget to change the status)
 - `Not applicable` → Not related to MPTCP, e.g. patches sent to netdev and our ML is in CC just for one patch: the others patches are then `Not applicable`
 
