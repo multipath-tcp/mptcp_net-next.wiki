@@ -94,12 +94,16 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * MIB counters for invalid mapping
   * A few optimisations/cleanup (that might affect perfs)
   * Bug-fix
-* **v5.15**: _TODO_
-  * Partial MP_FAIL support
+* **v5.15**: _Supporting more options and usability improvements_
+  * MP_FAIL support (without TCP fallback / infinite mapping)
   * Packet scheduler improvements (especially with backup subflows)
-  * Full mesh path management
+  * Full mesh path management support
   * Refactoring of ADD_ADDR and ECHO handling
   * Memory and execution optimization of option header transmit and receive
+  * Bug-fix and small optimisations
+* **v5.16**: _TODO_
+  * Support for MPTCP_INFO (similar to TCP_INFO)
+  * Bug-fix
   * WIP
 
 
