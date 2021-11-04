@@ -102,10 +102,15 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Refactoring of ADD_ADDR and ECHO handling
   * Memory and execution optimization of option header transmit and receive
   * Bug-fix and small optimisations
-* **v5.16**: _TODO_
-  * Support for MPTCP_INFO (similar to TCP_INFO)
-  * Bug-fix
-  * WIP
+* **v5.16**: _Supporting more socket options_
+  * Support for `MPTCP_INFO` socket option (similar to `TCP_INFO`)
+  * Support for `IP_TRANSPARENT` and `IP_FREEBIND` socket options (TProxy use-case)
+  * Support for `IP_TOS` socket option
+  * Default max additional subflows for the in-kernel PM is not set to 2
+  * Batch SNMP operations
+  * Bug-fix and optimisations
+* **v5.17**: _TODO_
+  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/12)
 
 
 ## Resources
