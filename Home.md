@@ -106,7 +106,7 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
   * Support for `MPTCP_INFO` socket option (similar to `TCP_INFO`)
   * Support for `IP_TRANSPARENT` and `IP_FREEBIND` socket options (TProxy use-case)
   * Support for `IP_TOS` socket option
-  * Default max additional subflows for the in-kernel PM is not set to 2
+  * Default max additional subflows for the in-kernel PM is now set to 2
   * Batch SNMP operations
   * Bug-fix and optimisations
 * **v5.17**: _TODO_
