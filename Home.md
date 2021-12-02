@@ -16,12 +16,17 @@ The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-en
 
 ## Talks and Articles
 
+In English:
+
 * [Multipath TCP on RHEL 8: From one to many subflows](https://developers.redhat.com/articles/2021/10/20/multipath-tcp-rhel-8-one-many-subflows)
 * [Netdev 0x14 (August 2020)](https://netdevconf.info/0x14/session.html?talk-using-upstream-MPTCP-in-linux-systems)
 * [Multipath TCP on Red Hat Enterprise Linux 8.3, From 0 to 1 subflows (August 2020)](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/)
 * [Linux Plumbers Conference Networking Track (September 2019)](https://linuxplumbersconf.org/event/4/contributions/435/)
 * [Netdev 0x12 (July 2018)](https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel)
 
+In Chinese (中文):
+
+* [Introduction to MPTCP at OpenEuler Summit 2021](https://live.issmart.com.cn/Live/issmart_live/#/pc?eventId=5482&liveId=0a15532b&lang=cn&utm_source=live)
 ## ChangeLog
 
 * **v5.6**: _Create MPTCPv1 sockets with a single subflow_
