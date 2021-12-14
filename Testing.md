@@ -57,6 +57,7 @@ scripts/config --enable CONFIG_NETLINK_DIAG
 scripts/config --enable CONFIG_FUSE_FS
 scripts/config --enable CONFIG_DYNAMIC_DEBUG
 scripts/config --enable CONFIG_BTF
+scripts/config --enable CONFIG_NET_NS_REFCNT_TRACKER
 
 #from syzkaller kernel_configs.md
 scripts/config --enable CONFIG_KCOV
