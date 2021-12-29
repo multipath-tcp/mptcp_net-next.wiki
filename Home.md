@@ -167,7 +167,7 @@ There are two different but active Linux kernel projects related MPTCP:
 
 ## MPTCPv0 vs MPTCPv1
 
-For the moment, there are also different versions of the specs:
+For the moment, there are also different versions of the protocol: RFC 6824 (MPTCPv0) and RFC 8684 (MPTCPv1).
 
 * MPTCPv0:
   * URL: https://www.rfc-editor.org/rfc/rfc6824.html
@@ -177,6 +177,8 @@ For the moment, there are also different versions of the specs:
   * Supported by the upstream version. Supported from the v0.96 version on the out-of-tree kernel.
 
 MPTCPv1 has significant changes that make it incompatible with v0. By design, the upstream version is not compatible with MPTCPv0. That is why `curl http://multipath-tcp.org/` will always say you don't support MPTCP(v0).
+
+Please note that MPTCPv0 and MPTCPv1 are not used to defined the different Linux kernel implementations (out-of-tree vs upstream), it is just the version of the protocol. Please use 'out-of-tree' and 'upstream' if you want to talk about the Linux kernel implementation.
 
 ## `curl http://multipath-tcp.org` is reporting I don't have MPTCP supported
 
