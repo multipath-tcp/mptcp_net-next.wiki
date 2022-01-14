@@ -109,13 +109,20 @@ In Chinese (中文):
   * Bug-fix and small optimisations
 * **v5.16**: _Supporting more socket options_
   * Support for `MPTCP_INFO` socket option (similar to `TCP_INFO`)
-  * Support for `IP_TRANSPARENT` and `IP_FREEBIND` socket options (TProxy use-case)
-  * Support for `IP_TOS` socket option
   * Default max additional subflows for the in-kernel PM is now set to 2
   * Batch SNMP operations
   * Bug-fix and optimisations
-* **v5.17**: _TODO_
-  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/12)
+* **v5.17**: _Even more socket options_
+  * Support for new `ioctls`: `SIOCINQ`, `OUTQ`, and `OUTQNSD`
+  * Support for new socket options: `IP_TOS`, `IP_FREEBIND`, `IPV6_FREEBIND`, `IP_TRANSPARENT`, `IPV6_TRANSPARENT`, `TCP_CORK` and `TCP_NODELAY`
+  * Support for `cmsgs`: `TCP_INQ`
+  * PM: Support changing the "backup" bit via Netlink (`ip mptcp`)
+  * PM: Do not block subflows creation on errors
+  * Packet scheduler improvement with better HoL-blocking estimation improving the stability
+  * Support sending `MP_FASTCLOSE` option (quick shutdown of the full MPTCP connection, similar to TCP RST in regular TCP)
+  * Bug-fix and optimisations
+* **v5.18**: _TODO_
+  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/13)
 
 
 ## Resources
