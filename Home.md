@@ -27,6 +27,7 @@ In English:
 In Chinese (中文):
 
 * [Introduction to MPTCP at OpenEuler Summit 2021](https://live.issmart.com.cn/Live/issmart_live/#/pc?eventId=5482&liveId=0a15532b&lang=cn&utm_source=live)
+
 ## ChangeLog
 
 * **v5.6**: _Create MPTCPv1 sockets with a single subflow_
@@ -144,11 +145,16 @@ In Chinese (中文):
 
 Here is a checklist:
 
-- [ ] Use a "recent" kernel with MPTCP support (`grep MPTCP /boot/config-<version>`)
+- [ ] Use a "recent" kernel with MPTCP support (`grep MPTCP /boot/config-<version>`), see [[#ChangeLog]] section
 - [ ] Make sure it has not been disabled: `sysctl net.mptcp.enabled`
 - [ ] You app should create socket with `IPPROTO_MPTCP` proto (`socket(AF_INET, SOCK_STREAM, IPPROTO_MPTCP);`). Legacy apps can be forced to create and use MPTCP sockets instead of TCP ones via the `mptcpize` command bundled with the [mptcpd](https://github.com/intel/mptcpd) daemon. There are also additional older workarounds available([1](https://github.com/pabeni/mptcp-tools/tree/master/use_mptcp) - [2](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/))
-- [ ] Configure the routing rules to use multiple subflows from multiple interfaces: [Configure Routing](http://multipath-tcp.org/pmwiki.php/Users/ConfigureRouting)
-- [ ] Configure the path manager using `ip mptcp` or [mptcpd](https://github.com/intel/mptcpd)
+- [ ] Configure the routing rules to use multiple subflows from multiple interfaces: [Configure Routing](https://multipath-tcp.org/pmwiki.php/Users/ConfigureRouting)
+- [ ] Configure the path manager using `ip mptcp` or [mptcpd](https://github.com/intel/mptcpd) on both the client and server, e.g.
+```
+ip mptcp limits set subflow 2 add_addr_accepted 2
+ip mptcp endpoint add <ip> dev <iface> <subflow|signal>
+```
+
 
 Please also *DO NOT* use multipath-tcp.org nor amiusingmptcp.de to check that you have MPTCP working: these services only support the v0 of the protocol while the upstream version only support the v1 and the two are not compatible.
 Please use tools like `tcpdump` and `wireshark` or check counters with `nstat` or directly in `/proc/net/netstat`.
