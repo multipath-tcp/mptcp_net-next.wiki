@@ -216,3 +216,9 @@ $ docker run -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it mptcp/mptcp
 ```
 
 For more details: https://github.com/multipath-tcp/mptcp-upstream-virtme-docker
+
+## Under heavy load, high number of retransmissions / dropped packets at the NIX RX queue level
+
+Even if with MPTCP, the subflow processing is done by the TCP stack, the main difference with plain TCP is that this processing does not use the socket backlog and always happens in BH. When the host is under heavy load, BH processing happens in `ksoftirqd` context, and there is some latency between the `ksoftirqd` scheduling and the moment `ksoftirqd` actually runs that. This depends on the process scheduler decisions (and settings).
+
+A way to reduce these retransmissions and avoid the dropped packets at the NIC level is to increase the NIC RX queue. See issue [#253](https://github.com/multipath-tcp/mptcp_net-next/issues/253) for more details.
