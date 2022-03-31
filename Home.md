@@ -122,8 +122,19 @@ In Chinese (中文):
   * Packet scheduler improvement with better HoL-blocking estimation improving the stability
   * Support sending `MP_FASTCLOSE` option (quick shutdown of the full MPTCP connection, similar to TCP RST in regular TCP)
   * Bug-fix and optimisations
-* **v5.18**: _TODO_
-  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/13)
+* **v5.18**: _Stabilisation_
+  * Support dynamic change of the Fullmesh PM flag
+  * Support for new socket options: `SNDTIMEO`
+  * Code cleanup:
+    * Clarify when MPTCP options can be used together
+    * _Constify_ a bunch of of helpers
+    * Make some OPS structure Read-Only
+  * Add MIBs for `MP_FASTCLOSE` and `MP_RST`
+  * Add tracepoint in `mptcp_sendmsg_frag()`
+  * Restricts RM_ADDR generation to previously explicitly announced ones
+  * Send ADD_ADDR echo before creating subflows
+* **v5.19**: _TODO_
+  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/14)
 
 
 ## Resources
