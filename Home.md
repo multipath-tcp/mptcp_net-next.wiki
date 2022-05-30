@@ -133,8 +133,15 @@ In Chinese (中文):
   * Add tracepoint in `mptcp_sendmsg_frag()`
   * Restricts RM_ADDR generation to previously explicitly announced ones
   * Send ADD_ADDR echo before creating subflows
-* **v5.19**: _TODO_
-  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/14)
+* **v5.19**: _Userspace control and fallbacks_
+  * Support for MPTCP path manager in user space
+  * Add MPTCP support for fallback to regular TCP for connections that have never connected additional subflows or transmitted out-of-sequence data (partial support for RFC8684 fallback)
+  * Fallback or reset MPTCP connections in case of checksum issues (`MP_FAIL` and `infinite mapping` support)
+  * Avoid races in MPTCP-level window tracking, stabilize and improve throughput
+  * Make 'ss -Ml' show MPTCP listen sockets
+  * BPF: Add BPF access to `mptcp_sock` structures and their meta data
+* **v5.20/v6.0**: _TODO_
+  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/15)
 
 
 ## Resources
