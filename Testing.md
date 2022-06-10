@@ -23,7 +23,7 @@ Note that a docker image can be used to prepare a dev environment ready to run t
 
 ## syzkaller
 
-[syzkaller](https://github.com/google/syzkaller/) is a kernel fuzzing tool for Linux and other kernels. Refer to the [syzkaller Linux setup instructions](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md). If you are using a recent version of golang, the install may work better if you first `export GO111MODULE=off`.
+[syzkaller](https://github.com/google/syzkaller/) is a kernel fuzzing tool for Linux and other kernels. Refer to the [syzkaller Linux setup instructions](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md).
 
 The syzkaller project has a [list of kernel config options](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md) that allow syzkaller to work best. Some options may slow down the test kernel quite a bit, if performance is an issue you might experiment with removing some of the debugging options in the "the more the better" section.
 
