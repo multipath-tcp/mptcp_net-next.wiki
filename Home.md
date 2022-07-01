@@ -4,7 +4,7 @@
 
 The goal of this community is to develop, maintain, and improve the Multipath TCP (MPTCP) protocol (v1 / [RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) in the upstream Linux kernel.
 
-Programs that were built to use TCP will still use the TCP connections when running on an MPTCP-enabled kernel unless the programmer/user/admin opts in to using Multipath TCP. Check the "[How to use MPTCP?](#how-to-use-mptcp)" section below for details on how pre-compiled or modified programs can be invoked or modified to use `IPPROTO_MPTCP` sockets.
+Programs that were built to use TCP will still use the TCP connections when running on an MPTCP-enabled kernel unless the programmer/user/admin opts-in to using Multipath TCP. Check the "[How to use MPTCP?](#how-to-use-mptcp)" section below for details on how pre-compiled or modified programs can use `IPPROTO_MPTCP` sockets.
 
 The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP (v0 / [RFC 6824](https://www.rfc-editor.org/rfc/rfc6824.html)) enabled Linux kernel available, however it was developed "out of tree" with different requirements in mind. Additional details are in the [Upstream vs out-of-tree implementations](upstream-vs-out-of-tree-implementations) section.
 
