@@ -2,17 +2,30 @@
 
 ## Overview
 
-The goal of this community is to develop and improve the MPTCP protocol ([RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) in the upstream Linux kernel.
+The goal of this community is to develop, maintain, and improve the Multipath TCP (MPTCP) protocol (v1 / [RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) in the upstream Linux kernel.
 
-Our basic guidelines for the upstream implementation are:
+Programs that were built to use TCP will still use the TCP connections when running on an MPTCP-enabled kernel unless the programmer/user/admin opts in to using Multipath TCP. Check the "[How to use MPTCP?](#how-to-use-mptcp)" section below for details on how pre-compiled or modified programs can be invoked or modified to use `IPPROTO_MPTCP` sockets.
 
-* TCP complexity can't increase. It's already a complex, performance-sensitive piece of software that every Linux user depends on. Intrusive changes have a risk of creating bugs or changing operation of the stack in unexpected ways.
+The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP (v0 / [RFC 6824](https://www.rfc-editor.org/rfc/rfc6824.html)) enabled Linux kernel available, however it was developed "out of tree" with different requirements in mind. Additional details are in the [Upstream vs out-of-tree implementations](upstream-vs-out-of-tree-implementations) section.
 
-* sk_buff structure size can't get bigger. It's already large and, if anything, the maintainers hope to reduce its size. Changes to the data structure size are amplified by the large number of instances in a busy system.
+## How to use MPTCP?
 
-* An additional protocol like MPTCP should be opt-in, so users of regular TCP continue to get the same type of connection and performance unless MPTCP is requested.
+Here is a checklist:
 
-The [Linux MultiPath TCP Project](https://multipath-tcp.org) also has a MPTCP-enabled kernel available, however it was developed with different requirements in mind and was not upstreamable as-is.
+- [ ] Use a "recent" kernel with MPTCP support (`grep MPTCP /boot/config-<version>`), see the [[ChangeLog|Home#ChangeLog]] section below. `CONFIG_MPTCP`, `CONFIG_MPTCP_IPV6`, and `CONFIG_INET_MPTCP_DIAG` are enabled in many current Linux distributions.
+- [ ] Confirm that MPTCP is enabled: `sysctl net.mptcp.enabled`
+- [ ] Your app should create sockets with `IPPROTO_MPTCP` as the proto: (`socket(AF_INET, SOCK_STREAM, IPPROTO_MPTCP);`). Legacy apps can be forced to create and use MPTCP sockets instead of TCP ones via the `mptcpize` command bundled with the [mptcpd](https://intel.github.io/mptcpd/) daemon. There are also additional older workarounds available([1](https://github.com/pabeni/mptcp-tools/tree/master/use_mptcp) - [2](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/))
+- [ ] Configure the routing rules to use multiple subflows from multiple interfaces: [Configure Routing](https://multipath-tcp.org/pmwiki.php/Users/ConfigureRouting)
+- [ ] Configure the path manager using `ip mptcp` or [mptcpd](https://intel.github.io/mptcpd/) on both the client and server, e.g.
+```
+ip mptcp limits set subflow 2 add_addr_accepted 2
+ip mptcp endpoint add <ip> dev <iface> <subflow|signal>
+```
+  - Kernels v5.16 and later have default limits that will establish multiple subflows if additional network interfaces are available locally or advertised by a peer. Older kernels will default to use single subflow connections.
+
+Please also *DO NOT* use multipath-tcp.org nor amiusingmptcp.de to check that you have MPTCP working: these services only support the v0 of the protocol while the upstream version only supports the v1, and the two are not compatible.
+Please use tools like `tcpdump` and `wireshark`, or check counters with `nstat` or directly in `/proc/net/netstat`.
+
 
 ## Talks and Articles
 
@@ -159,42 +172,24 @@ In Chinese (中文):
 * [[Patch prefixes]]
 
 
-## How to use MPTCP?
-
-Here is a checklist:
-
-- [ ] Use a "recent" kernel with MPTCP support (`grep MPTCP /boot/config-<version>`), see [[ChangeLog|Home#ChangeLog]] section
-- [ ] Make sure it has not been disabled: `sysctl net.mptcp.enabled`
-- [ ] You app should create socket with `IPPROTO_MPTCP` proto (`socket(AF_INET, SOCK_STREAM, IPPROTO_MPTCP);`). Legacy apps can be forced to create and use MPTCP sockets instead of TCP ones via the `mptcpize` command bundled with the [mptcpd](https://intel.github.io/mptcpd/) daemon. There are also additional older workarounds available([1](https://github.com/pabeni/mptcp-tools/tree/master/use_mptcp) - [2](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/))
-- [ ] Configure the routing rules to use multiple subflows from multiple interfaces: [Configure Routing](https://multipath-tcp.org/pmwiki.php/Users/ConfigureRouting)
-- [ ] Configure the path manager using `ip mptcp` or [mptcpd](https://intel.github.io/mptcpd/) on both the client and server, e.g.
-```
-ip mptcp limits set subflow 2 add_addr_accepted 2
-ip mptcp endpoint add <ip> dev <iface> <subflow|signal>
-```
-
-
-Please also *DO NOT* use multipath-tcp.org nor amiusingmptcp.de to check that you have MPTCP working: these services only support the v0 of the protocol while the upstream version only support the v1 and the two are not compatible.
-Please use tools like `tcpdump` and `wireshark` or check counters with `nstat` or directly in `/proc/net/netstat`.
-
-
 ## Upstream vs out-of-tree implementations
 
 There are two different but active Linux kernel projects related MPTCP:
 * out-of-tree:
   * URL: https://github.com/multipath-tcp/mptcp
   * It cannot be "upstreamed" to the official Linux kernel as it: there are too many modifications in the TCP stack.
-  * It is designed to have very good performances with MPTCP but it has an impact on normal TCP and the maintenance is harder.
+  * It is designed to have very good performance with MPTCP but it has an impact on normal TCP and the maintenance is more complex.
   * This version is used for the server behind http://multipath-tcp.org/
   * MPTCPv0 spec is supported
   * MPTCPv1 spec support is available from the v0.96 version
+  * Releases that are synced with older LTS kernels (v5.4 and earlier).
 * upstream: (here)
   * URL: https://github.com/multipath-tcp/mptcp_net-next
   * Available since v5.6 in the official Linux kernel (if enabled in the kernel config)
   * It is a new implementation designed to fit with upstream standards.
   * The work is ongoing, please see the [[ChangeLog|Home#ChangeLog]] section above to see what is supported
   * Only MPTCPv1 is supported
-  * Note: RHEL8 has MPTCP support based on this upstream implementation.
+  * Note: RHEL8 and later have MPTCP support based on this upstream implementation.
 
 ## MPTCPv0 vs MPTCPv1
 
