@@ -22,17 +22,20 @@ If you work on top of the `export`/`export-net` branches (instead of the `for-re
 
 For your information, the TopGit tree is looking like this:
 
-        * t/upstream
-        *   (...)
-        *   MPTCP commits for net-next
-        *   (...)
-        |\
-        | *   (...)
-        | * MPTCP commits for -net
-        | *   (...)
-        * | top of net-next branch
-        |\|
-        | * top of -net branch
-        | | (...)
+    * t/upstream
+    *   (...)
+    *   MPTCP commits for net-next
+    *   (...)
+    *
+    |\    --- (...) MPTCP commits only for -net (...) ---- t/upstream-net
+    | \ /
+    |  *   (...)
+    |  * MPTCP commits for -net (and net-next)
+    |  *   (...)
+    *  | top of 'net-next' branch
+    |\ |
+    | \|
+    |  * top of 'net' branch
+    |  | (...)
 
 To manipulate it, please look at this [README](https://github.com/multipath-tcp/mptcp_net-next/tree/scripts/utils#readme)
