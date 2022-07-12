@@ -10,9 +10,15 @@
 - `for-review` → same as `t/upstream` but without TopGit files: can be use as a base and target for your reviews, easier to rebase
 - `for-review-net` → same as `t/upstream-net` but without TopGit files: can be use as a base and target for your reviews, easier to rebase
 
-**Important**: TopGit is used to ease the maintenance and track each modifications, e.g. if we need to modify an existing commit from the `export` branch before sending it to netdev. **You don't need to use TopGit to send patches**, simply base your dev branch on top of the `for-review`/`for-review-net` branches or the `export`/`export-net` one.
+# Which branch to use?
 
-If you work on top of the `export`/`export-net` branches, use `git rebase --onto` or `git reset + cherry-pick` to sync with the latest version.
+**Important**: TopGit is used to ease the maintenance and track each modifications, e.g. if we need to modify an existing commit from the `export` branch before sending it to netdev. **You don't need to use TopGit to send patches**.
+
+Simply base your dev branch on top of the `for-review`/`for-review-net` branches or the `export`/`export-net` one.
+
+If you work on top of the `export`/`export-net` branches (instead of the `for-review`/`for-review-net` ones), use `git rebase --onto` or `git reset + cherry-pick` to sync with the latest version.
+
+# For MPTCP Maintainers only
 
 For your information, the TopGit tree is looking like this:
 
@@ -28,3 +34,5 @@ For your information, the TopGit tree is looking like this:
         |\|
         | * top of -net branch
         | | (...)
+
+To manipulate it, please look at this [README](https://github.com/multipath-tcp/mptcp_net-next/tree/scripts/utils#readme)
