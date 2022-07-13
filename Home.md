@@ -23,6 +23,8 @@ ip mptcp endpoint add <ip> dev <iface> <subflow|signal>
 ```
   - Kernels v5.16 and later have default limits that will establish multiple subflows if additional network interfaces are available locally or advertised by a peer. Older kernels will default to use single subflow connections.
 
+A small example/tutorial is available [here](https://www.tessares.net/mptcp-proxy-setup-at-home-easier-now/)
+
 Please also *DO NOT* use multipath-tcp.org nor amiusingmptcp.de to check that you have MPTCP working: these services only support the v0 of the protocol while the upstream version only supports the v1, and the two are not compatible.
 Please use tools like `tcpdump` and `wireshark`, or check counters with `nstat` or directly in `/proc/net/netstat`.
 
