@@ -5,7 +5,7 @@ The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during 
 ### Next Meetings
 
 * [2022-07-14](https://annuel2.framapad.org/p/mptcp_upstreaming_20220714)
-* [2022-07-21](https://annuel2.framapad.org/p/mptcp_upstreaming_20220721)
+* [2022-07-28](https://annuel2.framapad.org/p/mptcp_upstreaming_20220728)
 
 
 ### Previous Meeting Minutes
