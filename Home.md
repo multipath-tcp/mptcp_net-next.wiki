@@ -70,7 +70,7 @@ In Chinese (中文):
   * MPTCP SYN Cookie support
   * A few optimisations
   * Bug-fix
-* **v5.10**: _Send over multiple subflows at the same time and support more MPTCPv1 spec_
+* **v5.10** (LTS): _Send over multiple subflows at the same time and support more MPTCPv1 spec_
   * Multiple xmit: possibility to send data over multiple subflows
   * ADD_ADDR support with echo-bit
   * REMOVE_ADDR support
@@ -116,7 +116,7 @@ In Chinese (中文):
   * MIB counters for invalid mapping
   * A few optimisations/cleanup (that might affect perfs)
   * Bug-fix
-* **v5.15**: _Supporting more options and usability improvements_
+* **v5.15** (LTS): _Supporting more options and usability improvements_
   * MP_FAIL support (without TCP fallback / infinite mapping)
   * Packet scheduler improvements (especially with backup subflows)
   * Full mesh path management support
@@ -155,8 +155,11 @@ In Chinese (中文):
   * Avoid races in MPTCP-level window tracking, stabilize and improve throughput
   * Make 'ss -Ml' show MPTCP listen sockets
   * BPF: Add BPF access to `mptcp_sock` structures and their meta data
-* **v5.20/v6.0**: _TODO_
-  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/15)
+* **v6.0**: _Initial subflow as Backup and memory optimisations_
+  * Support changes to initial subflow priority (set the initial subflow as `backup`)
+  * Refactor the forward memory allocation to better cope with memory pressure with many open sockets, moving from a per socket cache to a per-CPU one
+* **v6.1** (LTS): _TODO_
+  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/16)
 
 
 ## Resources
