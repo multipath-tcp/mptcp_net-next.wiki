@@ -4,11 +4,13 @@ The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during 
 
 ### Next Meetings
 
-* [2022-09-08](https://annuel2.framapad.org/p/mptcp_upstreaming_20220908)
-* [2022-09-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20220915)
+* [2022-09-22](https://annuel2.framapad.org/p/mptcp_upstreaming_20220922)
+* [2022-09-29](https://annuel2.framapad.org/p/mptcp_upstreaming_20220929)
 
 ### Previous Meeting Minutes
 
+* [2022-09-15](https://lore.kernel.org/mptcp/d5c65f9f-3d76-2fbd-d4cb-91517f8a761f@tessares.net/T/#u)
+* [2022-09-08](https://lore.kernel.org/mptcp/5534f019-40e1-a7f1-c428-d7cb3dfaff12@tessares.net/T/#u)
 * [2022-09-01](https://lore.kernel.org/mptcp/9ae505ef-6cab-e375-8215-6712a67a7591@tessares.net/T/#u)
 * [2022-08-25](https://lore.kernel.org/mptcp/5c4d1628-f6f8-7984-f978-deb07cb4eb88@tessares.net/T/#u)
 * [2022-08-18](https://lore.kernel.org/mptcp/ab9064ce-2cab-0dc7-c8a4-a50d17c9b3ad@tessares.net/T/#u)
