@@ -12,7 +12,7 @@
 
 # Which branch to use?
 
-**Important**: TopGit is used to ease the maintenance and track each modifications, e.g. if we need to modify an existing commit from the `export` branch before sending it to netdev. **You don't need to use TopGit to send patches**.
+**Important**: TopGit is used to ease the maintenance and track all modifications, e.g. if we need to modify an existing commit from the `export` branch before sending it to netdev. **You don't need to use TopGit to send patches**.
 
 Simply base your dev branch on top of the `for-review`/`for-review-net` branches or the `export`/`export-net` one.
 
