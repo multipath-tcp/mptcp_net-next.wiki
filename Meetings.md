@@ -1,6 +1,6 @@
 ### Schedule
 
-The MPTCP upstreaming community usually meets each Thursday at 15:00 UTC during summer/daylight time, and 16:00 UTC during standard time.
+The MPTCP upstreaming community usually meets [virtually](https://meet.google.com/edk-rkrk-vaj) each Thursday at 15:00 UTC during summer/daylight time, and 16:00 UTC during standard time.
 
 ### Next Meetings
 
