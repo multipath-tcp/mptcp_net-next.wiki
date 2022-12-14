@@ -159,12 +159,18 @@ In Chinese (中文):
 * **v6.0**: _Initial subflow as Backup and memory optimisations_
   * Support changes to initial subflow priority (set the initial subflow as `backup`)
   * Refactor the forward memory allocation to better cope with memory pressure with many open sockets, moving from a per socket cache to a per-CPU one
-* **v6.1** (LTS): _User namespace and TFO support, send MP_FASTCLOSE like TCP RST_
+* **v6.1** (LTS): _User namespace and TFO sender support, send MP_FASTCLOSE like TCP RST_
   * Allow privileged Netlink operations from user namespaces
   * `TCP_FASTOPEN_CONNECT` support for a client to initiate MPTCP + TFO connections (data in the SYN). Note that the server support is still being developed
   * `MP_FASTCLOSE` are being sent in case of errors (equivalent to TCP RESET) and in more edge scenarios to mimic TCP behaviour
-* **v6.2**: _TODO_
-  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/17)
+* **v6.2**: _TFO receiver support_
+  * TFO receiver support
+  * `MSG_FASTOPEN`'s `sendmsg()` flag support
+  * Support of more socket options: `TCP_FASTOPEN`, `TCP_FASTOPEN_KEY`, `TCP_FASTOPEN_NO_COOKIE`
+  * Cleaner messages in case of error when creating endpoint
+  * Add Path Manager "listener" Netlink events for the userspace path manager
+* **v6.3**: _TODO_
+  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/18)
 
 
 ## Resources
