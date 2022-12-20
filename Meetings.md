@@ -1,16 +1,19 @@
 ### Schedule
 
-The MPTCP upstreaming community usually meets [virtually](https://meet.google.com/edk-rkrk-vaj) each Thursday at 15:00 UTC during summer/daylight time, and 16:00 UTC during standard time.
+The MPTCP upstreaming community usually meets [virtually](https://meet.google.com/edk-rkrk-vaj) each Tuesday at 15:30 UTC during summer/daylight time, and 16:30 UTC during standard time. Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`, e.g. [here](https://annuel2.framapad.org/p/mptcp_upstreaming_20221220)
 
 ### Next Meetings
 
-* [2022-12-08](https://annuel2.framapad.org/p/mptcp_upstreaming_20221208)
-* [2022-12-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20221215)
+* [2022-12-20](https://annuel2.framapad.org/p/mptcp_upstreaming_20221220)
+* No meeting the last week of December
+* [2023-01-03](https://annuel2.framapad.org/p/mptcp_upstreaming_20230103)
 
 ### Previous Meeting Minutes
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
+* [2022-12-15](TODO)
+* [2022-12-08](https://lore.kernel.org/mptcp/4f5cbf37-f2c7-9d48-4a21-1c8af0720409@tessares.net/T/)
 * [2022-12-01](https://lore.kernel.org/mptcp/d8779974-e03d-3b43-b18e-8c99c8e83b7c@tessares.net/T/)
 * [2022-11-24](https://lore.kernel.org/mptcp/0aa6c8e0-2915-69c6-d850-69b54c54dbed@tessares.net/T/)
 * [2022-11-17](https://lore.kernel.org/mptcp/7f28700a-3401-5189-b9a0-88a44695f698@tessares.net/T/)
