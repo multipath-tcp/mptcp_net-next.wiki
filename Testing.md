@@ -28,6 +28,7 @@ Note that a docker image can be used to prepare a dev environment ready to run t
 The syzkaller project has a [list of kernel config options](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md) that allow syzkaller to work best. Some options may slow down the test kernel quite a bit, if performance is an issue you might experiment with removing some of the debugging options in the "the more the better" section.
 
 Here's a bash script that will generate an MPTCP / syzkaller kernel config with all relevant options enabled:
+
 ```bash
 #!/bin/bash
 
@@ -65,8 +66,6 @@ scripts/config --enable CONFIG_KCOV_INSTRUMENT_ALL
 scripts/config --enable CONFIG_KCOV_ENABLE_COMPARISONS
 scripts/config --enable CONFIG_DEBUG_FS
 
-scripts/config --enable CONFIG_DEBUG_KMEMLEAK
-
 scripts/config --enable CONFIG_DEBUG_INFO
 
 scripts/config --enable CONFIG_KALLSYMS
@@ -87,9 +86,42 @@ scripts/config --disable CONFIG_RANDOMIZE_BASE
 scripts/config --enable CONFIG_CONFIGFS_FS
 scripts/config --enable CONFIG_SECURITYFS
 
+scripts/config --set-val CONFIG_DEFAULT_HUNG_TASK_TIMEOUT 140
+scripts/config --set-val CONFIG_RCU_CPU_STALL_TIMEOUT 100
+scripts/config --enable CONFIG_SOFTLOCKUP_DETECTOR
+scripts/config --enable CONFIG_HARDLOCKUP_DETECTOR
+scripts/config --enable CONFIG_BOOTPARAM_HARDLOCKUP_PANIC
+scripts/config --enable CONFIG_BOOTPARAM_SOFTLOCKUP_PANIC
+scripts/config --enable CONFIG_DETECT_HUNG_TASK
+scripts/config --enable CONFIG_WQ_WATCHDOG
+
+scripts/config --enable CONFIG_TUN
+
+make olddefconfig
+```
+
+More details in [syzkaller doc](https://github.com/google/syzkaller/blob/master/docs/linux/kernel_configs.md).
+
+The best is to use the above config for a bit of time, to build up the corpus.
+
+Then you can add `KASAN`:
+
+```
 scripts/config --enable CONFIG_KASAN
 scripts/config --enable CONFIG_KASAN_INLINE
 
+make olddefconfig
+```
+
+Then when the KASAN-kernel stops finding interesting things, progressively add one of these, then a mix:
+
+```
+scripts/config --enable CONFIG_DEBUG_KMEMLEAK
+
+make olddefconfig
+```
+
+```
 scripts/config --enable CONFIG_FAULT_INJECTION
 scripts/config --enable CONFIG_FAULT_INJECTION_DEBUG_FS
 scripts/config --enable CONFIG_FAULT_INJECTION_USERCOPY
@@ -99,7 +131,10 @@ scripts/config --enable CONFIG_FAIL_MAKE_REQUEST
 scripts/config --enable CONFIG_FAIL_IO_TIMEOUT
 scripts/config --enable CONFIG_FAIL_FUTEX
 
-# "the more the better"
+make olddefconfig
+```
+
+```
 scripts/config --enable CONFIG_LOCKDEP
 scripts/config --enable CONFIG_PROVE_LOCKING
 scripts/config --enable CONFIG_DEBUG_ATOMIC_SLEEP
@@ -109,21 +144,11 @@ scripts/config --enable CONFIG_REFCOUNT_FULL
 scripts/config --enable CONFIG_FORTIFY_SOURCE
 scripts/config --enable CONFIG_HARDENED_USERCOPY
 scripts/config --enable CONFIG_LOCKUP_DETECTOR
-scripts/config --enable CONFIG_SOFTLOCKUP_DETECTOR
-scripts/config --enable CONFIG_HARDLOCKUP_DETECTOR
-scripts/config --enable CONFIG_BOOTPARAM_HARDLOCKUP_PANIC
-scripts/config --enable CONFIG_DETECT_HUNG_TASK
-scripts/config --enable CONFIG_WQ_WATCHDOG
-
-scripts/config --set-val CONFIG_DEFAULT_HUNG_TASK_TIMEOUT 140
-scripts/config --set-val CONFIG_RCU_CPU_STALL_TIMEOUT 100
-
-scripts/config --enable CONFIG_TUN
 
 make olddefconfig
 ```
 
-Before running syzkaller you will need to create a config file. Here is a config.cfg template, with some exclusions for system calls that can consume significant test time but are not relevant for MPTCP. Be sure to substitute the directory names as needed for your system anywhere you see $ENVIRONMENT_VARIABLE-style names (except the disable_syscalls list). You can also increase the vm count variable depending on your available CPU cores and memory.
+Before running syzkaller you will need to create a config file. Here is a `config.cfg` template, with some exclusions for system calls that can consume significant test time but are not relevant for MPTCP. Be sure to substitute the directory names as needed for your system anywhere you see `$ENVIRONMENT_VARIABLE-style` names (except the `disable_syscalls` list). You can also increase the vm count variable depending on your available CPU cores and memory.
 
 ```json
 {
@@ -140,16 +165,18 @@ Before running syzkaller you will need to create a config file. Here is a config
 "openat$nullb", "ioctl$SCSI_IOCTL_SEND_COMMAND", "lremovexattr", "mknod$loop", "write$binfmt_script", "syz_open_dev$sg", "write$nbd",
 "prlimit64", "write$P9_RRENAMEAT", "fcntl$addseals", "finit_module", "ioctl$KDSETMODE", "write$FUSE_NOTIFY_STORE",
 "ioctl$TIOCL_SETVESABLANK", "fsmount", "socket$vsock_stream", "socketpair$unix", "socket$nl_audit", "connect$unix", "bind$unix"],
-        "procs": 8,
+        "procs": 24,
         "type": "qemu",
         "vm": {
-                "count": 2,
+                "count": 12,
                 "kernel": "$YOUR_BUILD_DIR/arch/x86/boot/bzImage",
                 "cpu": 2,
                 "mem": 2048
         }
 }
 ```
+
+(feel free to change the number of `procs`, vm `count`, `cpu` and `mem`)
 
 In addition to the syzkaller configuration, your system will need to have QEMU installed. Before running syzkaller the first time, you will need to create a vm image with the `create-image.sh` tool that's part of syzkaller and is mentioned in the [VM setup](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md#vm-setup) section of the syzkaller docs. That script depends on the `debootstrap` tool, which is available on many Linux distros (Debian-based or not).
 
