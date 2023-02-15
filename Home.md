@@ -1,5 +1,9 @@
 # Linux MPTCP Upstream Project
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/768677/219029765-c7ae363d-034f-4755-a7b0-543a4ea4debf.svg" alt="Tux MPTCP logo"/>
+</p>
+
 ## Overview
 
 The goal of this community is to develop, maintain, and improve the Multipath TCP (MPTCP) protocol (v1 / [RFC 8684](https://www.rfc-editor.org/rfc/rfc8684.html)) in the upstream Linux kernel.
