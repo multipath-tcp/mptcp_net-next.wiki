@@ -174,8 +174,12 @@ In Chinese (中文):
   * Support of more socket options: `TCP_FASTOPEN`, `TCP_FASTOPEN_KEY`, `TCP_FASTOPEN_NO_COOKIE`
   * Cleaner messages in case of error when creating endpoint
   * Add Path Manager "listener" Netlink events for the userspace path manager
-* **v6.3**: _TODO_
-  * [WIP](https://github.com/multipath-tcp/mptcp_net-next/projects/18)
+* **v6.3**: _ProcFS info and mix v4/v6 subflows_
+  * Add statistics for MPTCP sockets in use in `/proc/net/protocols`
+  * Path-Manager: in-kernel: allow to use mixed IPv4 and IPv6 addresses
+  * Some clean-up and small improvements (MPTCP and selftests)
+* **v6.4**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/2/views/1)
 
 
 ## Resources
