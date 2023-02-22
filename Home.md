@@ -38,6 +38,7 @@ Please use tools like `tcpdump` and `wireshark`, or check counters with `nstat` 
 In English:
 
 * [Multipath TCP on RHEL 8: From one to many subflows](https://developers.redhat.com/articles/2021/10/20/multipath-tcp-rhel-8-one-many-subflows) (blog)
+* [FOSDEM 2023 (February 2023)](https://fosdem.org/2023/schedule/event/mptcp_upstream/) (video)
 * [Linux Plumbers Conference (LPC) Networking Track (September 2022)](https://lpc.events/event/16/contributions/1354/) (video)
 * [Netdev 0x14 (August 2020)](https://netdevconf.info/0x14/session.html?talk-using-upstream-MPTCP-in-linux-systems) (video)
 * [Multipath TCP on Red Hat Enterprise Linux 8.3, From 0 to 1 subflows (August 2020)](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/) (blog)
