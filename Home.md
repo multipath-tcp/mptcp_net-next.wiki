@@ -178,8 +178,12 @@ In Chinese (中文):
   * Add statistics for MPTCP sockets in use in `/proc/net/protocols`
   * Path-Manager: in-kernel: allow to use mixed IPv4 and IPv6 addresses
   * Some clean-up and small improvements (MPTCP and selftests)
-* **v6.4**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/2/views/1)
+* **v6.4**: _Improvement around the reception of connection requests_
+  * Refactoring around the reception of MPC/MPJ connection requests
+  * `MPTCP_INFO` and Netlink (`ss -M`): do not fill info not used by the PM in used
+  * Move first subflow allocation at MPC access time
+* **v6.5**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/3/views/1)
 
 
 ## Resources
