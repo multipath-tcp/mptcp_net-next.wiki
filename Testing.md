@@ -140,7 +140,6 @@ scripts/config --enable CONFIG_PROVE_LOCKING
 scripts/config --enable CONFIG_DEBUG_ATOMIC_SLEEP
 scripts/config --enable CONFIG_PROVE_RCU
 scripts/config --enable CONFIG_DEBUG_VM
-scripts/config --enable CONFIG_REFCOUNT_FULL
 scripts/config --enable CONFIG_FORTIFY_SOURCE
 scripts/config --enable CONFIG_HARDENED_USERCOPY
 scripts/config --enable CONFIG_LOCKUP_DETECTOR
