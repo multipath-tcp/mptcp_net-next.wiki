@@ -182,7 +182,13 @@ In Chinese (中文):
   * Refactoring around the reception of MPC/MPJ connection requests
   * `MPTCP_INFO` and Netlink (`ss -M`): do not fill info not used by the PM in used
   * Move first subflow allocation at MPC access time
-* **v6.5**: _TODO_
+* **v6.5**: _More exposed info_
+  * LSM/SELinux: correctly inherit labels on MPTCP subflows
+  * New ADD_ADDR (+ echo) transmission MIB counters
+  * New aggregated data counters exposed via Netlink and `getsockopt(MPTCP_INFO)`
+  * New `getsockopt(MPTCP_FULL_INFO)` aggregating MPTCP and subflows info (with ID)
+  * Some clean-up and small improvements (MPTCP and selftests + support of old kernels)
+* **v6.6**: _TODO_
   * [WIP](https://github.com/orgs/multipath-tcp/projects/3/views/1)
 
 
