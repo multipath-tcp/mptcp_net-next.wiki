@@ -188,8 +188,13 @@ In Chinese (中文):
   * New aggregated data counters exposed via Netlink and `getsockopt(MPTCP_INFO)`
   * New `getsockopt(MPTCP_FULL_INFO)` aggregating MPTCP and subflows info (with ID)
   * Some clean-up and small improvements (MPTCP and selftests + support of old kernels)
-* **v6.6**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/3/views/1)
+* **v6.6**: _Forcing using MPTCP with BPF_
+  * Allow forcing using MPTCP with BPF ([example](https://git.kernel.org/bpf/bpf-next/c/ddba122428a7))
+  * Refactoring to get rid of `msk->subflow`
+  * Preparation for future extension of the packet scheduler
+  * Some improvements in the selftests: TAP for subtests, uniformity, colours
+* **v6.7**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/5)
 
 
 ## Resources
