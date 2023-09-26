@@ -4,9 +4,8 @@ The MPTCP upstreaming community usually meets [virtually](https://meet.google.co
 
 ### Next Meetings
 
-* [2023-08-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20230815) (cancelled)
-* [2023-08-22](https://annuel2.framapad.org/p/mptcp_upstreaming_20230822)
-* [2023-08-29](https://annuel2.framapad.org/p/mptcp_upstreaming_20230829)
+* [2023-09-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20230926) (cancelled)
+* [2023-10-03](https://annuel2.framapad.org/p/mptcp_upstreaming_20231003)
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
 
@@ -14,6 +13,10 @@ Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
+* [2023-09-19](https://lore.kernel.org/mptcp/86ddb693-33d5-41f0-94fe-6df6ec919494@tessares.net/T/)
+* [2023-09-12](https://lore.kernel.org/mptcp/cfe429a6-3634-4d47-b60e-5e051b9e921b@tessares.net/T/)
+* [2023-08-29](https://lore.kernel.org/mptcp/03478d60-9738-41b6-aa86-cfcb4f87c286@tessares.net/T/)
+* [2023-08-22](https://lore.kernel.org/mptcp/fe56f3f1-6b70-4c23-a887-d629d754d50f@tessares.net/T/)
 * [2023-08-08](https://lore.kernel.org/mptcp/dd5ca99a-df4b-4253-ae45-367e881a5eb4@tessares.net/T/)
 * [2023-08-01](https://lore.kernel.org/mptcp/336e8b92-8416-44a3-917f-5fcb1ae3a919@tessares.net/T/)
 * [2023-07-25](https://lore.kernel.org/mptcp/65fe37fd-583a-a756-0ffe-609feb21141f@tessares.net/T/)
