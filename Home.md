@@ -193,8 +193,17 @@ In Chinese (中文):
   * Refactoring to get rid of `msk->subflow`
   * Preparation for future extension of the packet scheduler
   * Some improvements in the selftests: TAP for subtests, uniformity, colours
-* **v6.7**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/5)
+* **v6.7**: _MPTCP YNL and packet scheduler improvements_
+  * Convert Netlink code to use YAML spec for better API validation and documentation, see [YNL](https://docs.kernel.org/userspace-api/netlink/intro-specs.html)
+  * New sysctl for make after break timeout: `net.mptcp.close_timeout`
+  * Support `SO_RCVLOWAT` socket option (instead of ignoring it)
+  * Ignore `net.ipv4.tcp_notsent_lowat` at subflow level not to foul the packet scheduler
+  * Reduce overhead on transmit part
+  * Refactor sndbuf auto-tuning to improve the situation when being limited by the send buffer
+  * Some clean-up in MPTCP code and selftests
+* **v6.8**: _TODO_
+  * New `MPTCP_INFO` and Netlink (`ss -M`) counter: `subflows_total`, taking into account the initial subflow (compared to `subflows` which only looks at additional subflows)
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/6)
 
 
 ## Resources
