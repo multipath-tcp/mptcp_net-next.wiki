@@ -1,11 +1,11 @@
 ### Schedule
 
-The MPTCP upstreaming community usually meets [virtually](https://meet.google.com/ykz-qmys-zjh) each Tuesday at 15:30 UTC during summer/daylight time, and 16:30 UTC during standard time. It is open to everybody
+The MPTCP upstreaming community usually meets [virtually](https://meet.google.com/ykz-qmys-zjh) each Wednesday at 15:30 UTC during summer/daylight time, and 16:30 UTC during standard time. It is open to everybody
 
 ### Next Meetings
 
-* [2023-11-07](https://annuel2.framapad.org/p/mptcp_upstreaming_20231107)
 * [2023-11-14](https://annuel2.framapad.org/p/mptcp_upstreaming_20231114)
+* [2023-11-22](https://annuel2.framapad.org/p/mptcp_upstreaming_20231122) → **Now on Wednesday**
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
 
@@ -13,6 +13,7 @@ Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
+* [2023-11-07](https://lore.kernel.org/mptcp/f46cb5b0-430f-48b7-8e4f-248351a316df@kernel.org/T/)
 * [2023-10-31](https://lore.kernel.org/mptcp/e2de3015-addb-40be-9e94-71ca1d2a6e75@kernel.org/T/)
 * [2023-10-18](https://lore.kernel.org/mptcp/4dd85547-d4a9-4390-8471-863faca23fe2@kernel.org/T/)
 * [2023-10-10](https://lore.kernel.org/mptcp/5b1b9d86-db0e-4f59-b832-d2559619891e@kernel.org/T/)
