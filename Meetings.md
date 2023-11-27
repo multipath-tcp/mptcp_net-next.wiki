@@ -13,7 +13,7 @@ Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
-* [2023-11-22](TODO)
+* [2023-11-22](https://lore.kernel.org/mptcp/9f88e6e0-6989-4641-9c20-0b803e213846@kernel.org/T/)
 * [2023-11-14](https://lore.kernel.org/mptcp/07eaee9f-7a52-4ed3-ae2d-1fb62af3e1a3@kernel.org/T/)
 * [2023-11-07](https://lore.kernel.org/mptcp/f46cb5b0-430f-48b7-8e4f-248351a316df@kernel.org/T/)
 * [2023-10-31](https://lore.kernel.org/mptcp/e2de3015-addb-40be-9e94-71ca1d2a6e75@kernel.org/T/)
