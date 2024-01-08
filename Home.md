@@ -201,9 +201,13 @@ In Chinese (中文):
   * Reduce overhead on transmit part
   * Refactor sndbuf auto-tuning to improve the situation when being limited by the send buffer
   * Some clean-up in MPTCP code and selftests
-* **v6.8**: _TODO_
+* **v6.8**: _New counters_
   * New `MPTCP_INFO` and Netlink (`ss -M`) counter: `subflows_total`, taking into account the initial subflow (compared to `subflows` which only looks at additional subflows)
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/6)
+  * New _Current Established_ (`CurrEstab`) MPTCP MIB counter, showing the current number of established MPTCP connections, visible with `nstat` for example.
+  * Support `IP_LOCAL_PORT_RANGE` and `IP_BIND_ADDRESS_NO_PORT` socket options.
+  * Some code refactoring and sharing resources in selftests scripts.
+* **v6.9**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/7)
 
 
 ## Resources
