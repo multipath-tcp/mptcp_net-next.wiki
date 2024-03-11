@@ -206,8 +206,14 @@ In Chinese (中文):
   * New _Current Established_ (`CurrEstab`) MPTCP MIB counter, showing the current number of established MPTCP connections, visible with `nstat` for example.
   * Support `IP_LOCAL_PORT_RANGE` and `IP_BIND_ADDRESS_NO_PORT` socket options.
   * Some code refactoring and sharing resources in selftests scripts.
-* **v6.9**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/7)
+* **v6.9**: _`TCP_NOTSENT_LOWAT`, new Netlink commands, selftests_
+  * Support `TCP_NOTSENT_LOWAT` socket option.
+  * Userspace Path-Manager: support new `dump addrs` and `get addr` Netlink commands
+  * Some improvements in the selftests: colours, less duplicated code, shellcheck compliant, uniformity
+  * Debug: check the protocol in `(mp)tcp_sk()` with `DEBUG_NET`, annotate lockless accesses, clean-ups
+  * Improved CI support: BPF, KVM support, ShellCheck, notifications.
+* **v6.10**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/8)
 
 
 ## Resources
