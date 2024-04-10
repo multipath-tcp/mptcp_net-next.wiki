@@ -25,7 +25,9 @@ The Docker image used by the public CIs can be used to create a basic kernel dev
 Download the kernel source code and then run these two commands to download the latest Docker image and run it:
 
 ```bash
-$ docker run --pull always -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it mptcp/mptcp-upstream-virtme-docker:latest <manual-normal | manual-debug | auto-normal | auto-debug | auto-all>
+docker run --pull always -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it \
+  mptcp/mptcp-upstream-virtme-docker:latest \
+  <manual-normal | manual-debug | auto-normal | auto-debug | auto-all>
 ```
 
 For more details: https://github.com/multipath-tcp/mptcp-upstream-virtme-docker
