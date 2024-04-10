@@ -2,23 +2,21 @@
 
 ## Workflow
 
-In the short/middle term, the goal is to have a Patchew instance setup to create a tag each time a new patch is sent on our mailing list. This new tag will trigger a build and results will be displayed there.
-
-While this is being prepared, patches are validated each time the `export` branch is modified along with a new tag.
+[Patchew](https://patchew.org/MPTCP/) is used to create a tag each time new patches are sent to our mailing list. This new tag will trigger multiple builds and results will be displayed on [Patchwork](https://patchwork.kernel.org/project/mptcp/list/?state=*).
 
 ## Jobs
 
-Once per day, a [Github Action](https://github.com/multipath-tcp/mptcp_net-next/actions/workflows/update-tg-tree.yml) is scheduled to sync our tree with the [Netdev's net-next](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/) repo.
+Once per day, a [Github Action](https://github.com/multipath-tcp/mptcp_net-next/actions/workflows/update-tg-tree.yml) is scheduled to sync our tree with the Netdev's [net-next](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/) and [net](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net.git/) repos.
 
 Each time the tree is updated, a new tag, `export/<date>T<time>` is created.
 
-New tags trigger two other jobs so far:
-* A [Github Action](https://github.com/multipath-tcp/mptcp_net-next/actions/workflows/build-validation.yml) to build the kernel with different kernel configurations and static checks
-* A [Cirrus-CI instance](https://cirrus-ci.com/github/multipath-tcp/mptcp_net-next) is in charge of running tests in KVMs.
+New tags trigger multiple jobs: build with different kernel options (e.g. i386/x86_64, with/without v6 and/or MPTCP), run the test suite (selftests, kunit, packetdrill), checkpatch, shellcheck, etc. Check our [GitHub Actions](https://github.com/multipath-tcp/mptcp_net-next/actions) workflows for more details.
 
 ## Results
 
-Results are also posted on our [IRC channel](https://github.com/multipath-tcp/mptcp_net-next/wiki#resources).
+Results are published on the "[Flakes](https://ci-results.mptcp.dev/flakes.html)" webpage.
+
+They are also posted on our [IRC channel](https://github.com/multipath-tcp/mptcp_net-next/wiki#resources).
 
 ## Local development
 
@@ -27,8 +25,7 @@ The Docker image used by the public CIs can be used to create a basic kernel dev
 Download the kernel source code and then run these two commands to download the latest Docker image and run it:
 
 ```bash
-$ docker pull mptcp/mptcp-upstream-virtme-docker:latest
-$ docker run -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it mptcp/mptcp-upstream-virtme-docker:latest <manual-normal | manual-debug | auto-normal | auto-debug | auto-all>
+$ docker run --pull always -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it mptcp/mptcp-upstream-virtme-docker:latest <manual-normal | manual-debug | auto-normal | auto-debug | auto-all>
 ```
 
 For more details: https://github.com/multipath-tcp/mptcp-upstream-virtme-docker
