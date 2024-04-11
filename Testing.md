@@ -2,6 +2,8 @@
 
 The MPTCP Linux community uses three main tools for test purposes: kselftest, syzkaller, and packetdrill.
 
+For kernel development, we recommend using the [MPTCP Virtme Docker image](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker)
+
 ## kselftest
 
 A set of test scripts and associated programs are included in the kernel source tree: [tools/testing/selftests/net/mptcp](https://github.com/multipath-tcp/mptcp_net-next/tree/export/tools/testing/selftests/net/mptcp)
