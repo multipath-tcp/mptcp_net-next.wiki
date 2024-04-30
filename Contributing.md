@@ -1,4 +1,10 @@
-Patches with new features and bug fixes are of course welcome.
+# Contributing
+
+This page is about modifying MPTCP in the Upstream Linux kernel. Patches with new features and bug fixes are of course welcome. There are also many other ways to contribute to MPTCP in general: [adding native MPTCP support in apps](https://www.mptcp.dev/apps.html) (or asking to add native MPTCP support), testing, reporting bugs, talking about it, helping new users, asking to enable it by default on servers and devices, improving our [website](https://www.mptcp.dev), etc.
+
+
+***
+
 
 ## Testing the modifications
 
