@@ -8,7 +8,7 @@ Like many kernel subsystems, patches can be sent to our mailing list ([mptcp@lis
 
 ### It is easy with `b4`
 
-Sending patches by emails is **not difficult**, not more than setting up a GitHub account, send the SSH key, etc. To help with this task, we recommend to use [b4](https://b4.docs.kernel.org/en/latest/contributor/overview.html). After having [installed](https://b4.docs.kernel.org/en/latest/installing.html) it, you can [prepare](https://b4.docs.kernel.org/en/latest/contributor/prep.html) your environment with a new Git branch, and either use a [web-endpoint](https://b4.docs.kernel.org/en/latest/contributor/send.html) or an [SMTP server](https://b4.docs.kernel.org/en/latest/contributor/send.html) to `b4 send` your patches (use the `--reflect` to test that before).
+Sending patches by emails is **not difficult**, not more than setting up a GitHub account, send the SSH key, etc. To help with this task, we recommend to use [b4](https://b4.docs.kernel.org/en/latest/contributor/overview.html). After having [installed](https://b4.docs.kernel.org/en/latest/installing.html) it, you need to either configure the [web-endpoint](https://b4.docs.kernel.org/en/latest/contributor/send.html) or an [SMTP server](https://git-send-email.io/#step-2) in the git config file, before using [`b4 prep`](https://b4.docs.kernel.org/en/latest/contributor/prep.html) to create a new branch, and [`b4 send`](https://b4.docs.kernel.org/en/latest/contributor/send.html) to send your patches (use the `--reflect` to test that before).
 
 In short, once `b4` has been installed and configured, the workflow looks like:
 
@@ -47,4 +47,6 @@ It is the same as the one of Netdev, see their [FAQ](https://www.kernel.org/doc/
 
 ## Testing the modifications
 
-[CI](CI)
+It is easy to run locally all regressions tests by using [MPTCP Upstream Virtme Docker](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker) as explained in the [CI](CI) page.
+
+Note that if you send modifications in a new branch in a fork in GitHub, the CI will also execute the same tests.
