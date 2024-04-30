@@ -1,5 +1,11 @@
 Patches with new features and bug fixes are of course welcome.
 
+## Testing the modifications
+
+It is easy to run locally all regressions tests by using [MPTCP Upstream Virtme Docker](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker) or to have a prompt in a VM using the modified kernel as explained in the [CI](CI) page.
+
+Note that if you send modifications in a new branch in a fork in GitHub, the CI will also execute the same tests.
+
 ## Patches are shared on the mailing list
 
 ### Why?
@@ -26,7 +32,7 @@ b4 send
 
 Once sent, the patches will be tested by our CI. A report will be sent on Patchwork. See the [CI](CI) page for more details.
 
-## Commit message
+## Commit messages
 
 Please **always** include the reason why this patch is needed: we can easily list the modifications you did by looking at the diff, but understanding why you did that, why this way and not another, etc. is harder to find.
 
@@ -34,7 +40,7 @@ For more details, please check the [kernel doc](https://www.kernel.org/doc/html/
 
 ## Code style
 
-It is the same as the one of Netdev, see their [FAQ](https://www.kernel.org/doc/html/latest/process/maintainer-netdev.html) for more details.
+It is the same as the one for Netdev, see their [FAQ](https://www.kernel.org/doc/html/latest/process/maintainer-netdev.html) for more details.
 
 ### tl;dr
 
@@ -42,11 +48,5 @@ It is the same as the one of Netdev, see their [FAQ](https://www.kernel.org/doc/
 * For fixes, the `Fixes:` tag is required, regardless of the tree
 * Don't post large series (> 15 patches), break them up
 * Don't repost your patches within one 24h period
-* [Reverse xmas tree](https://www.kernel.org/doc/html/latest/process/maintainer-netdev.html) for the variable declaration
+* [Reverse Xmas tree](https://www.kernel.org/doc/html/latest/process/maintainer-netdev.html) for the variable declaration
 * Use [`checkpatch.pl`](https://www.kernel.org/doc/html/latest/dev-tools/checkpatch.html), e.g. `./scripts/checkpatch.pl -g HEAD`
-
-## Testing the modifications
-
-It is easy to run locally all regressions tests by using [MPTCP Upstream Virtme Docker](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker) as explained in the [CI](CI) page.
-
-Note that if you send modifications in a new branch in a fork in GitHub, the CI will also execute the same tests.
