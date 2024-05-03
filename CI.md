@@ -4,6 +4,12 @@
 
 [Patchew](https://patchew.org/MPTCP/) is used to create a tag each time new patches are sent to our mailing list. This new tag will trigger multiple builds and results will be displayed on [Patchwork](https://patchwork.kernel.org/project/mptcp/list/?state=*).
 
+### Base patches
+
+Patches should be based on top of ones of these branches: `export`, `for-review`, and eventually `export-net`, `for-review-net`, `net-next` and `net`. Check the [Git Branches](../Git-Branches) page for more details about them. Fixes that are valid for older versions have to be applied on top of one of these branches before being backported.
+
+If patches depend on other ongoing work that has not been applied yet, the cover-letter (or the individual patch) should [contain a tag](https://lists.gnu.org/archive/html/qemu-devel/2017-08/msg01288.html) line `Based-on: <$MESSAGE_ID>`, so [Patchew](https://patchew.org/MPTCP/) can resolve the dependence, and trigger the CI.
+
 ## Jobs
 
 Once per day, a [Github Action](https://github.com/multipath-tcp/mptcp_net-next/actions/workflows/update-tg-tree.yml) is scheduled to sync our tree with the Netdev's [net-next](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net-next.git/) and [net](https://git.kernel.org/pub/scm/linux/kernel/git/netdev/net.git/) repos.
