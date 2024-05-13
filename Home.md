@@ -207,8 +207,9 @@ In Chinese (中文):
 
 ## Resources
 
-* Mailing list: mptcp@lists.linux.dev
+* Mailing list: [mptcp@lists.linux.dev](mailto:mptcp@lists.linux.dev) (**plain text only**):
   * Anyone may view the [archives](https://lore.kernel.org/mptcp)
+  * Subscribe by sending an empty email **in plain text** to [mptcp+subscribe@lists.linux.dev](mailto:mptcp+subscribe@lists.linux.dev)
 * Repositories: https://github.com/multipath-tcp/mptcp_net-next.git, see the different [[Git Branches]]
 * Issues are logged on [Github](https://github.com/multipath-tcp/mptcp_net-next/issues)
 * IRC: `#mptcp` on irc.libera.chat. For more details about sub-channels: [[IRC]]
