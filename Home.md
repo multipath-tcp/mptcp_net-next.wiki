@@ -98,7 +98,7 @@ In Chinese (中文):
   * New MIB counters: active MPC, token creation fallback
   * socket options:
     * only admit explicitly supported ones
-    * support new ones: SO_KEEPALIVE, SO_PRIORITY, SO_RCV/SNDBUFF, SO_BINDTODEVICE/IFINDEX, SO_LINGER, SO_MARK, SO_INCOMING_CPU, SO_DEBUG, TCP_CONGESTION and TCP_INFO
+    * support new ones: SO_KEEPALIVE, SO_PRIORITY, SO_RCV/SNDBUFF, SO_BINDTODEVICE/IFINDEX, SO_LINGER, SO_MARK, SO_INCOMING_CPU, SO_DEBUG, TCP_CONGESTION and TCP_INFO (`TCP_KEEPIDLE`, `TCP_KEEPINTVL`, `TCP_KEEPCNT` have been added in backports)
   * debug: new tracepoints support
   * Retransmit DATA_FIN support
   * MSG_TRUNC and MSG_PEEK support
@@ -116,7 +116,7 @@ In Chinese (中文):
   * Packet scheduler improvements (especially with backup subflows)
   * Full mesh path management support
   * Refactoring of ADD_ADDR and ECHO handling
-  * Memory and execution optimization of option header transmit and receive
+  * Memory and execution optimisation of option header transmit and receive
   * Bug-fix and small optimisations
 * **v5.16**: _Supporting more socket options_
   * Support for `MPTCP_INFO` socket option (similar to `TCP_INFO`)
@@ -137,7 +137,7 @@ In Chinese (中文):
   * Support for new socket options: `SNDTIMEO`
   * Code cleanup:
     * Clarify when MPTCP options can be used together
-    * _Constify_ a bunch of of helpers
+    * _Constify_ a bunch of helpers
     * Make some OPS structure Read-Only
   * Add MIBs for `MP_FASTCLOSE` and `MP_RST`
   * Add tracepoint in `mptcp_sendmsg_frag()`
@@ -149,7 +149,7 @@ In Chinese (中文):
   * Fallback or reset MPTCP connections in case of checksum issues (`MP_FAIL` and `infinite mapping` support)
   * Avoid races in MPTCP-level window tracking, stabilize and improve throughput
   * Make 'ss -Ml' show MPTCP listen sockets
-  * BPF: Add BPF access to `mptcp_sock` structures and their meta data
+  * BPF: Add BPF access to `mptcp_sock` structures and their metadata
 * **v6.0**: _Initial subflow as Backup and memory optimisations_
   * Support changes to initial subflow priority (set the initial subflow as `backup`)
   * Refactor the forward memory allocation to better cope with memory pressure with many open sockets, moving from a per socket cache to a per-CPU one
@@ -165,7 +165,7 @@ In Chinese (中文):
   * Add Path Manager "listener" Netlink events for the userspace path manager
 * **v6.3**: _ProcFS info and mix v4/v6 subflows_
   * Add statistics for MPTCP sockets in use in `/proc/net/protocols`
-  * Path-Manager: in-kernel: allow to use mixed IPv4 and IPv6 addresses
+  * Path-Manager: in-kernel: allow using mixed IPv4 and IPv6 addresses
   * Some clean-up and small improvements (MPTCP and selftests)
 * **v6.4**: _Improvement around the reception of connection requests_
   * Refactoring around the reception of MPC/MPJ connection requests
@@ -188,7 +188,7 @@ In Chinese (中文):
   * Support `SO_RCVLOWAT` socket option (instead of ignoring it)
   * Ignore `net.ipv4.tcp_notsent_lowat` at subflow level not to foul the packet scheduler
   * Reduce overhead on transmit part
-  * Refactor sndbuf auto-tuning to improve the situation when being limited by the send buffer
+  * Refactor sndbuf auto-tuning to improve the situation when being limited by the sent buffer
   * Some clean-up in MPTCP code and selftests
 * **v6.8**: _New counters_
   * New `MPTCP_INFO` and Netlink (`ss -M`) counter: `subflows_total`, taking into account the initial subflow (compared to `subflows` which only looks at additional subflows)
@@ -202,7 +202,16 @@ In Chinese (中文):
   * Debug: check the protocol in `(mp)tcp_sk()` with `DEBUG_NET`, annotate lockless accesses, clean-ups
   * Improved CI support: BPF, KVM support, ShellCheck, notifications.
 * **v6.10**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/8)
+  * "Last time" info in `getsockopt(MPTCP_INFO)` and Netlink Diag (`ss -M`)
+  * `getsockopt(TCP_IS_MPTCP)` to check for MPTCP fallback to TCP
+  * Optimisation if `getsockopt(MPTCP_INFO)` is used with no buffer (`optlen == 0`)
+  * `net.mptcp.available_schedulers` new sysctl knob
+  * Possibility to trace reset reasons
+  * Some improvements in the selftests: less duplicated code, options to use IPRoute2 for all tests
+  * Improved CI support: Virtme NG, [Tracking regressions](https://ci-results.mptcp.dev/flakes.html)
+  * Dev tools: CLang and VSCode support in [MPTCP Upstream Virtme Docker](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker.
+* **v6.11**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/9)
 
 
 ## Resources
