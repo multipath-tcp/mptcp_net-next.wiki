@@ -201,7 +201,7 @@ In Chinese (中文):
   * Some improvements in the selftests: colours, less duplicated code, shellcheck compliant, uniformity
   * Debug: check the protocol in `(mp)tcp_sk()` with `DEBUG_NET`, annotate lockless accesses, clean-ups
   * Improved CI support: BPF, KVM support, ShellCheck, notifications.
-* **v6.10**: _TODO_
+* **v6.10**: _New info, sockopt, tracing_
   * "Last time" info in `getsockopt(MPTCP_INFO)` and Netlink Diag (`ss -M`)
   * `getsockopt(TCP_IS_MPTCP)` to check for MPTCP fallback to TCP
   * Optimisation if `getsockopt(MPTCP_INFO)` is used with no buffer (`optlen == 0`)
