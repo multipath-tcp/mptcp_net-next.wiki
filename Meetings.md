@@ -4,8 +4,8 @@ The MPTCP upstreaming community usually meets [virtually](https://meet.google.co
 
 ### Next Meetings
 
-* [2024-06-19](https://annuel2.framapad.org/p/mptcp_upstreaming_20240619)
 * [2024-06-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20240626)
+* [2024-07-03](https://annuel2.framapad.org/p/mptcp_upstreaming_20240703)
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
 
