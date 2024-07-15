@@ -203,13 +203,15 @@ Note that a docker image can be used to prepare a dev environment ready to run t
 
 ## Decoding a stacktrace
 
-In some cases, the kernel will print a stacktrace -- you should see `Call Trace:` in the middle in the kernel logs. Running the `decode_stacktrace.sh` script will resolve addresses, and improve the output:
+In some cases, the kernel will print a stacktrace -- you should see `Call Trace:` in the middle in the kernel logs. Running the [`decode_stacktrace.sh`](https://github.com/multipath-tcp/mptcp_net-next/blob/export/scripts/decode_stacktrace.sh) script will resolve addresses, and improve the output:
 
 ```shell
 ./scripts/decode_stacktrace.sh /PATH/TO/vmlinux /PATH/TO/kernel-source-dir
 ```
 
-The `vmlinux` image had to be built with debugging info. If the kernel was installed via a package manager -- e.g. default installation on most GNU/Linux distribution like Debian, Ubuntu, RHEL, Fedora, CentOS, etc. -- you probably need to install an extra package like `linux-image-(...)-dbgsym`, `kernel-(...)-debug` or `kernel-(...)-dbg`. Refer to you distribution's documentation to find out what to do in your case.
+This [script](https://github.com/multipath-tcp/mptcp_net-next/blob/export/scripts/decode_stacktrace.sh) is not specific to MPTCP, you can find more examples on how to use it elsewhere on the Internet.
+
+The `vmlinux` image had to be built with debugging info. If the kernel was installed via a package manager -- e.g. default installation on most GNU/Linux distribution like Debian, Ubuntu, RHEL, Fedora, CentOS, etc. -- you probably need to install an extra package like `linux-image-$(uname -r)-dbgsym`, `kernel-(...)-debug` or `kernel-(...)-dbg`. Refer to you distribution's documentation to find out what to do in your case.
 
 If you compiled your kernel yourself, you can get more details [there](https://stackoverflow.com/a/72732926) for example.
 
