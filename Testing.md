@@ -209,4 +209,13 @@ In some cases, the kernel will print a stacktrace -- you should see `Call Trace:
 ./scripts/decode_stacktrace.sh /PATH/TO/vmlinux /PATH/TO/kernel-source-dir
 ```
 
-For more details, you can for example look [there](https://stackoverflow.com/a/72732926).
+The `vmlinux` image had to be built with debugging info. If the kernel was installed via a package manager -- e.g. default installation on most GNU/Linux distribution like Debian, Ubuntu, RHEL, Fedora, CentOS, etc. -- you probably need to install an extra package like `linux-image-(...)-dbgsym`, `kernel-(...)-debug` or `kernel-(...)-dbg`. Refer to you distribution's documentation to find out what to do in your case.
+
+If you compiled your kernel yourself, you can get more details [there](https://stackoverflow.com/a/72732926) for example.
+
+If you use the [docker image](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker), the stacktrace is automatically decoded in "auto" mode. In manual mode, you can use:
+
+```shell
+cd <kernel source dir>
+cat stacktrace.txt | ./scripts/decode_stacktrace.sh .virtme/build/vmlinux $PWD .virtme/build/.virtme_mods
+```
