@@ -203,4 +203,10 @@ Note that a docker image can be used to prepare a dev environment ready to run t
 
 ## Decoding a stacktrace
 
-In some cases, the kernel will print a stacktrace -- you should see `Call Trace:` in the middle in the kernel logs. Running `./scripts/decode_stacktrace.sh /PATH/TO/vmlinux /PATH/TO/kernel-source-dir` script will resolve addresses, and improve the output. For more details, you can for example look [there](https://stackoverflow.com/a/72732926).
+In some cases, the kernel will print a stacktrace -- you should see `Call Trace:` in the middle in the kernel logs. Running the `decode_stacktrace.sh` script will resolve addresses, and improve the output:
+
+```shell
+./scripts/decode_stacktrace.sh /PATH/TO/vmlinux /PATH/TO/kernel-source-dir
+```
+
+For more details, you can for example look [there](https://stackoverflow.com/a/72732926).
