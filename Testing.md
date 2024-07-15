@@ -200,3 +200,7 @@ $ sudo ./packetdrill/run_all.py -vslS mptcp/
 ```
 
 Note that a docker image can be used to prepare a dev environment ready to run tests and more. For more details, see [here](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker).
+
+## Decoding a stacktrace
+
+In some cases, the kernel will print a stacktrace -- you should see `Call Trace:` in the middle in the kernel logs. Running `./scripts/decode_stacktrace.sh /PATH/TO/vmlinux /PATH/TO/kernel-source-dir` script will resolve addresses, and improve the output. For more details, you can for example look [there](https://stackoverflow.com/a/72732926).
