@@ -209,7 +209,7 @@ In Chinese (中文):
   * Possibility to trace reset reasons
   * Some improvements in the selftests: less duplicated code, options to use IPRoute2 for all tests
   * Improved CI support: Virtme NG, [Tracking regressions](https://ci-results.mptcp.dev/flakes.html)
-  * Dev tools: CLang and VSCode support in [MPTCP Upstream Virtme Docker](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker.
+  * Dev tools: CLang and VSCode support in [MPTCP Upstream Virtme Docker](https://github.com/multipath-tcp/mptcp-upstream-virtme-docker).
 * **v6.11**: _Fixes_
   * Mainly some fixes that have been / are being backported to stable versions.
   * Some small improvements to reduce duplicated code
