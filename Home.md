@@ -213,8 +213,14 @@ In Chinese (中文):
 * **v6.11**: _Fixes_
   * Mainly some fixes that have been / are being backported to stable versions.
   * Some small improvements to reduce duplicated code
-* **v6.12**: _TODO_
+* **v6.12**: _Cache Fallback_
+  * Fallback to TCP in case of MPTCP blackhole
+  * Cache the info about the blackholes, to directly fallback to TCP for 1h+, see [`blackhole_timeout` sysctl](https://docs.kernel.org/next/networking/mptcp-sysctl.html)
+  * New MIB counters for sent `MP_JOIN`
+  * CI: [Code coverage](https://ci-results.mptcp.dev/lcov/)
   * [WIP](https://github.com/orgs/multipath-tcp/projects/10)
+* **v6.13**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/11)
 
 
 ## Resources
