@@ -119,7 +119,7 @@ In Chinese (中文):
   * Memory and execution optimisation of option header transmit and receive
   * Bug-fix and small optimisations
 * **v5.16**: _Supporting more socket options_
-  * Support for `MPTCP_INFO` socket option (similar to `TCP_INFO`)
+  * Support for `MPTCP_INFO` socket option (similar to `TCP_INFO`) on the `SOL_MPTCP` (`284`) level + `MPTCP_TCPINFO` and `MPTCP_SUBFLOW_ADDRS` to get info per subflow
   * Default max additional subflows for the in-kernel PM is now set to 2
   * Batch SNMP operations
   * Bug-fix and optimisations
@@ -169,13 +169,13 @@ In Chinese (中文):
   * Some clean-up and small improvements (MPTCP and selftests)
 * **v6.4**: _Improvement around the reception of connection requests_
   * Refactoring around the reception of MPC/MPJ connection requests
-  * `MPTCP_INFO` and Netlink (`ss -M`): do not fill info not used by the PM in used
+  * `getsockopt(SOL_MPTCP, MPTCP_INFO)` and Netlink (`ss -M`): do not fill info not used by the PM in used
   * Move first subflow allocation at MPC access time
 * **v6.5**: _More exposed info_
   * LSM/SELinux: correctly inherit labels on MPTCP subflows
   * New ADD_ADDR (+ echo) transmission MIB counters
-  * New aggregated data counters exposed via Netlink and `getsockopt(MPTCP_INFO)`
-  * New `getsockopt(MPTCP_FULL_INFO)` aggregating MPTCP and subflows info (with ID)
+  * New aggregated data counters exposed via Netlink and `getsockopt(SOL_MPTCP, MPTCP_INFO)`
+  * New `getsockopt(SOL_MPTCP, MPTCP_FULL_INFO)` aggregating MPTCP and subflows info (with ID)
   * Some clean-up and small improvements (MPTCP and selftests + support of old kernels)
 * **v6.6**: _Forcing using MPTCP with BPF_
   * Allow forcing using MPTCP with BPF ([example](https://git.kernel.org/bpf/bpf-next/c/ddba122428a7))
@@ -202,9 +202,9 @@ In Chinese (中文):
   * Debug: check the protocol in `(mp)tcp_sk()` with `DEBUG_NET`, annotate lockless accesses, clean-ups
   * Improved CI support: BPF, KVM support, ShellCheck, notifications.
 * **v6.10**: _New info, sockopt, tracing_
-  * "Last time" info in `getsockopt(MPTCP_INFO)` and Netlink Diag (`ss -M`)
-  * `getsockopt(TCP_IS_MPTCP)` to check for MPTCP fallback to TCP
-  * Optimisation if `getsockopt(MPTCP_INFO)` is used with no buffer (`optlen == 0`)
+  * "Last time" info in `getsockopt(SOL_MPTCP, MPTCP_INFO)` and Netlink Diag (`ss -M`)
+  * `getsockopt(SOL_TCP, TCP_IS_MPTCP)` to check for MPTCP fallback to TCP
+  * Optimisation if `getsockopt(SOL_MPTCP, MPTCP_INFO)` is used with no buffer (`optlen == 0`)
   * `net.mptcp.available_schedulers` new sysctl knob
   * Possibility to trace reset reasons
   * Some improvements in the selftests: less duplicated code, options to use IPRoute2 for all tests
