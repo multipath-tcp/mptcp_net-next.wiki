@@ -219,6 +219,11 @@ In Chinese (中文):
   * New MIB counters for sent `MP_JOIN`
   * CI: [Code coverage](https://ci-results.mptcp.dev/lcov/)
 * **v6.13**: _TODO_
+  * BPF selftests ([1](https://github.com/multipath-tcp/mptcp_net-next/commit/83752e12896a) [2](https://github.com/multipath-tcp/mptcp_net-next/commit/cd19b885106e)) to show how to set socket options per subflow
+  * Send ACK notifications (addresses and priority) on non-stale subflows
+  * In case of missing DSS, tell the other peer there was a "middlebox interference" in the RST
+  * Switch to a lockless way to list packet schedulers and to dump MPTCP endpoints
+* **v6.14**: _TODO_
   * [WIP](https://github.com/orgs/multipath-tcp/projects/11)
 
 
