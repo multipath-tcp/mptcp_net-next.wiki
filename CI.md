@@ -8,7 +8,7 @@
 
 Patches should be based on top of ones of these branches: `export`, `for-review`, and eventually `export-net`, `for-review-net`, `net-next` and `net`. Check the [Git Branches](../Git-Branches) page for more details about them. Fixes that are valid for older versions have to be applied on top of one of these branches before being backported.
 
-If patches depend on other ongoing work that has not been applied yet, the cover-letter (or the individual patch) should [contain a tag](https://lists.gnu.org/archive/html/qemu-devel/2017-08/msg01288.html) line `Based-on: <$MESSAGE_ID>`, so [Patchew](https://patchew.org/MPTCP/) can resolve the dependence, and trigger the CI.
+If patches depend on other ongoing work that has not been applied yet, the cover-letter (or the individual patch) should [contain a tag](https://lists.gnu.org/archive/html/qemu-devel/2017-08/msg01288.html) line `Based-on: <$MESSAGE_ID>` where `$MESSAGE_ID` is the Message-ID of the previous cover-letter (or the individual patch), so [Patchew](https://patchew.org/MPTCP/) can resolve the dependence, and trigger the CI.
 
 ## Jobs
 
