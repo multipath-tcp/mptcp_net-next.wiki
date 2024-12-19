@@ -221,3 +221,34 @@ If you use the [docker image](https://github.com/multipath-tcp/mptcp-upstream-vi
 cd <kernel source dir>
 cat stacktrace.txt | ./scripts/decode_stacktrace.sh .virtme/build/vmlinux $PWD .virtme/build/.virtme_mods
 ```
+
+## Launch a syzrepro
+
+Get syzkaller ready: (more details [here](https://github.com/google/syzkaller/blob/master/docs/linux/setup.md))
+
+```
+cd <Workspace>
+git clone git@github.com:google/syzkaller.git
+cd syzkaller
+make
+```
+
+Launch `syz-execprog` (adapt the links, the timeout, the number of CPUs, and the path to syzkaller on your host):
+
+```shell
+cd <kernel source code>
+mkdir -p patches
+curl -o patches/MY_ISSUE.config <CONFIG_LINK>
+curl -o patches/MY_ISSUE.syz <SYZ REPRO LINK>
+echo "cd /opt/syzkaller/bin/linux_amd64/ &&
+      timeout 30m ./syz-execprog -repeat=0 -procs=\$((\$(nproc) * 4)) \
+      $PWD/patches/MY_ISSUE.syz" > .virtme-exec-run
+
+docker run -v "${PWD}:${PWD}:rw" -w "${PWD}" \
+      -e INPUT_CPUS=14 \
+      -v "/PATH/TO/SYZKALLER:/opt/syzkaller:rw" \
+      -v "${PWD}/.home:/root:rw" --rm \
+      -it --privileged --pull always \
+      mptcp/mptcp-upstream-virtme-docker:latest \
+      auto-debug patches/MY_ISSUE.config
+```
