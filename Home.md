@@ -223,8 +223,12 @@ In Chinese (中文):
   * In case of missing DSS, tell the other peer there was a "middlebox interference" in the RST
   * Switch to a lockless way to list packet schedulers and to dump MPTCP endpoints
   * BPF selftests ([1](https://github.com/multipath-tcp/mptcp_net-next/commit/83752e12896a) [2](https://github.com/multipath-tcp/mptcp_net-next/commit/cd19b885106e)) to show how to set socket options per subflow
-* **v6.14**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/11)
+* **v6.14**: _Control SYN + MPC retransmissions_
+  * New [`syn_retrans_before_tcp_fallback` sysctl](https://docs.kernel.org/next/networking/mptcp-sysctl.html) to control the number of SYN + `MP_CAPABLE` retransmissions before falling back to TCP.
+  * Selftests: more stats info in case of errors.
+  * PM: preparation work to make it more modular
+* **v6.13**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/13)
 
 
 ## Resources
