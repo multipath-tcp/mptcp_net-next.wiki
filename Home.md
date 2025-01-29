@@ -227,7 +227,7 @@ In Chinese (中文):
   * New [`syn_retrans_before_tcp_fallback` sysctl](https://docs.kernel.org/next/networking/mptcp-sysctl.html) to control the number of SYN + `MP_CAPABLE` retransmissions before falling back to TCP.
   * Selftests: more stats info in case of errors.
   * PM: preparation work to make it more modular
-* **v6.13**: _TODO_
+* **v6.15**: _TODO_
   * [WIP](https://github.com/orgs/multipath-tcp/projects/13)
 
 
