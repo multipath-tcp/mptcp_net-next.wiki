@@ -4,8 +4,8 @@ The MPTCP upstreaming community usually meets [virtually](https://meet.google.co
 
 ### Next Meetings
 
-* [2025-01-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20250115)
-* [2025-01-29](https://annuel2.framapad.org/p/mptcp_upstreaming_20250129)
+* [2025-02-12](https://annuel2.framapad.org/p/mptcp_upstreaming_20250212)
+* [2025-02-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20250226)
 
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
@@ -14,6 +14,8 @@ Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
+* [2025-01-29](https://lore.kernel.org/mptcp/51db9c4a-37f3-49b2-9bc8-0dc4bb1962da@kernel.org/T/)
+* [2025-01-15](https://lore.kernel.org/mptcp/d3b5c040-d677-42ed-984a-d9d4e5daceae@kernel.org/T/)
 * [2024-12-18](https://lore.kernel.org/mptcp/3775f729-dffd-4ecc-8dde-dfce17e775bf@kernel.org/T/)
 * [2024-12-04](https://lore.kernel.org/mptcp/9afb4c78-f13f-410f-a532-8a57499ff3cd@kernel.org/T/)
 * [2024-11-20](https://lore.kernel.org/mptcp/bcc3a101-3e4b-4630-b093-8aca509a6007@kernel.org/T/)
