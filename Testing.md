@@ -68,7 +68,7 @@ scripts/config --enable CONFIG_KCOV_INSTRUMENT_ALL
 scripts/config --enable CONFIG_KCOV_ENABLE_COMPARISONS
 scripts/config --enable CONFIG_DEBUG_FS
 
-scripts/config --enable CONFIG_DEBUG_INFO
+scripts/config --enable CONFIG_DEBUG_INFO_DWARF_TOOLCHAIN_DEFAULT
 
 scripts/config --enable CONFIG_KALLSYMS
 scripts/config --enable CONFIG_KALLSYMS_ALL
@@ -84,6 +84,9 @@ scripts/config --enable CONFIG_MEMCG
 scripts/config --enable CONFIG_USER_NS
 
 scripts/config --disable CONFIG_RANDOMIZE_BASE
+
+scripts/config --enable CONFIG_CMDLINE_BOOL
+scripts/config --set-str CONFIG_CMDLINE "net.ifnames=0"
 
 scripts/config --enable CONFIG_CONFIGFS_FS
 scripts/config --enable CONFIG_SECURITYFS
