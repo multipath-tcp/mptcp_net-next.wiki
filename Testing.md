@@ -152,7 +152,7 @@ scripts/config --enable CONFIG_LOCKUP_DETECTOR
 make olddefconfig
 ```
 
-Before running syzkaller you will need to create a config file. Here is a `config.cfg` template, with some exclusions for system calls that can consume significant test time but are not relevant for MPTCP. Be sure to substitute the directory names as needed for your system anywhere you see `$ENVIRONMENT_VARIABLE-style` names (except the `disable_syscalls` list). You can also increase the vm count variable depending on your available CPU cores and memory.
+Before running syzkaller you will need to create a config file. Here is a `config.cfg` template, with some exclusions for system calls that can consume significant test time but are not relevant for MPTCP. Be sure to substitute the directory names as needed for your system anywhere you see `$ENVIRONMENT_VARIABLE-style` names (except the `enable_syscalls` list). You can also increase the vm count variable depending on your available CPU cores and memory.
 
 ```json
 {
@@ -164,18 +164,14 @@ Before running syzkaller you will need to create a config file. Here is a `confi
         "image": "$YOUR_SYZ_IMAGE_DIR/stretch.img",
         "sshkey": "$YOUR_SYZ_IMAGE_DIR/stretch.id_rsa",
         "syzkaller": "/home/$USER/gopath/src/github.com/google/syzkaller",
-        "disable_syscalls": ["perf_event_open", "syz_mount_image", "syz_read_part_table", "openat$ttyprintk", "mount", "mkdir",
-"openat$ptmx", "mq_open", "fsetxattr", "rt_tgsigqueueinfo", "ioctl$VT_RESIZE", "ioctl$TIOCVHANGUP", "get_robust_list",
-"openat$nullb", "ioctl$SCSI_IOCTL_SEND_COMMAND", "lremovexattr", "mknod$loop", "write$binfmt_script", "syz_open_dev$sg", "write$nbd",
-"prlimit64", "write$P9_RRENAMEAT", "fcntl$addseals", "finit_module", "ioctl$KDSETMODE", "write$FUSE_NOTIFY_STORE",
-"ioctl$TIOCL_SETVESABLANK", "fsmount", "socket$vsock_stream", "socketpair$unix", "socket$nl_audit", "connect$unix", "bind$unix"],
-        "procs": 6,
+	"enable_syscalls": ["sendfile", "socket", "socketpair", "accept", "accept4", "bind", "connect", "sendto", "recvfrom", "getsockname", "getpeername", "listen", "setsockopt", "getsockopt","syz_emit_ethernet", "syz_extract_tcp_res", "ioctl", "sendmsg", "sendmmsg", "recvmsg", "recvmmsg", "shutdown", "splice", "pipe", "close", "clone", "fcntl", "writev", "poll", "select", "epoll_ctl", "epoll_wait", "epoll_create", "epoll_create1", "epoll_pwait", "syz_genetlink_get_family_id", "syz_init_net_socket", "openat", "syz_open_dev"],
+	"procs": 8,
         "type": "qemu",
         "vm": {
                 "count": 12,
                 "kernel": "$YOUR_BUILD_DIR/arch/x86/boot/bzImage",
                 "cpu": 2,
-                "mem": 2048
+                "mem": 3072
         }
 }
 ```
