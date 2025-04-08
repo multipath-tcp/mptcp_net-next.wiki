@@ -4,9 +4,8 @@ The MPTCP upstreaming community usually meets [virtually](https://meet.google.co
 
 ### Next Meetings
 
-* ~~[2025-03-12](https://annuel2.framapad.org/p/mptcp_upstreaming_20250312)~~ → **Cancelled** ([netdev 0x19](https://netdevconf.info/0x19/sessions/bof/mptcp-present-future-and-its-development-workflow-ci.html))
-* [2025-03-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20250326)
 * [2025-04-09](https://annuel2.framapad.org/p/mptcp_upstreaming_20250409)
+* [2025-04-23](https://annuel2.framapad.org/p/mptcp_upstreaming_20250423)
 
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
@@ -15,6 +14,7 @@ Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
+* [2025-03-26](https://lore.kernel.org/mptcp/bdec920a-885b-4df1-beb6-8358312ec48e@kernel.org/T/)
 * [2025-02-26](https://lore.kernel.org/mptcp/77f20bc3-11cf-4774-94c5-5e9f05bc5b48@kernel.org/T/)
 * [2025-02-12](https://lore.kernel.org/mptcp/aa05375b-148b-4f85-90bd-8b4f89d79200@kernel.org/T/)
 * [2025-01-29](https://lore.kernel.org/mptcp/51db9c4a-37f3-49b2-9bc8-0dc4bb1962da@kernel.org/T/)
