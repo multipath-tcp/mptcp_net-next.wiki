@@ -231,7 +231,7 @@ In Chinese (中文):
   * Optimise MPTCP performance in single subflow mode by ~29%.
   * Expose TCP ULP diagnostic info (MPTCP subflows) to non-admin users.
   * PM: a lot of cleanups and preparation work (e.g. new `pm_kernel.c` file) to allow future extensions
-  * PM: `net.mptcp.path_manager` (and `net.mptcp.available_path_managers`) Sysctl knob replaces `net.mptcp.pm_type`
+  * PM: `net.mptcp.path_manager` (and `net.mptcp.available_path_managers`) Sysctl knob deprecates `net.mptcp.pm_type`
   * Misc small optimisations and code coverage
 * **v6.16**: _TODO_
   * [WIP](https://github.com/orgs/multipath-tcp/projects/14)
