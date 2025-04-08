@@ -227,8 +227,14 @@ In Chinese (中文):
   * New [`syn_retrans_before_tcp_fallback` sysctl](https://docs.kernel.org/next/networking/mptcp-sysctl.html) to control the number of SYN + `MP_CAPABLE` retransmissions before falling back to TCP.
   * Selftests: more stats info in case of errors.
   * PM: preparation work to make it more modular
-* **v6.15**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/13)
+* **v6.15**: _Single subflow optimisation + prepare PM extension_
+  * Optimise MPTCP performance in single subflow mode by ~29%.
+  * Expose TCP ULP diagnostic info (MPTCP subflows) to non-admin users.
+  * PM: a lot of cleanups and preparation work (e.g. new `pm_kernel.c` file) to allow future extensions
+  * PM: `net.mptcp.path_manager` (and `net.mptcp.available_path_managers`) Sysctl knob replaces `net.mptcp.pm_type`
+  * Misc small optimisations and code coverage
+* **v6.16**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/14)
 
 
 ## Resources
