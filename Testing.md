@@ -189,6 +189,8 @@ $ bin/syz-manager -config config.cfg
 
 syzkaller can generate reproducer programs. Sometimes these reproducers are included in MPTCP bug reports. See the [syzkaller "reproducing crashes" docs](https://github.com/google/syzkaller/blob/master/docs/reproducing_crashes.md) for information about running these.
 
+When multiple machines can run syzkaller in parallel (using different KConfig), it is interesting to use [`syz-hub`](https://github.com/google/syzkaller/blob/master/docs/hub.md) to share info.
+
 ## packetdrill
 
 The MPTCP project has a [MPTCP fork of packetdrill](https://github.com/multipath-tcp/packetdrill). That github project page has instructions for building packetdrill. To run the MPTCP tests, use:
