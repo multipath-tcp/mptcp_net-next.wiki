@@ -233,8 +233,12 @@ In Chinese (中文):
   * PM: a lot of cleanups and preparation work (e.g. new `pm_kernel.c` file) to allow future extensions
   * PM: `net.mptcp.path_manager` (and `net.mptcp.available_path_managers`) Sysctl knob deprecates `net.mptcp.pm_type`
   * Misc small optimisations and code coverage
-* **v6.16**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/14)
+* **v6.16**: _Prep work and code coverage_
+  * New `MPJoinRejected` MIB counter
+  * Preparation work for future PM and Sched written in BPF
+  * Improved [code coverage](https://ci-results.mptcp.dev/lcov/export/index.html)
+* **v6.17**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/15)
 
 
 ## Resources
