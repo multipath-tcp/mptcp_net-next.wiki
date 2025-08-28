@@ -237,8 +237,10 @@ In Chinese (中文):
   * New `MPJoinRejected` MIB counter
   * Preparation work for future PM and Sched written in BPF
   * Improved [code coverage](https://ci-results.mptcp.dev/lcov/export/index.html)
-* **v6.17**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/15)
+* **v6.17**: `TCP_MAXSEG`
+  * Support `TCP_MAXSEG` socket option.
+* **v6.18**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/16)
 
 
 ## Resources
