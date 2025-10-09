@@ -240,7 +240,16 @@ In Chinese (中文):
 * **v6.17**: `TCP_MAXSEG`
   * Support `TCP_MAXSEG` socket option.
 * **v6.18**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/16)
+  * perf: record subflows in RPS table for effective aRFS
+  * perf: receive buffer auto-tuning improvement
+  * PM: adaptive `ADD_ADDR` retransmission timeout: depending on the connection's RTT, instead of 2 min by default
+  * PM: in-kernel: add `laminar` endpoints to use them in reaction to `ADD_ADDR`, but only once.
+  * PM: only add `server-side` attribute when it is the case in the Netlink notifications in case of new (fully-established) connections
+  * internal: use HMAC-SHA256 library instead of open-coded HMAC
+  * internal: many confusing in-kernel PM specific variables have been renamed
+  * (usable client side with C-flag for the in-kernel PM, and announce when this flag is set in the Netlink notifications: backported to stable versions)
+* **v6.19**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/17)
 
 
 ## Resources
