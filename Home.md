@@ -234,11 +234,12 @@ In Chinese (中文):
   * PM: `net.mptcp.path_manager` (and `net.mptcp.available_path_managers`) Sysctl knob deprecates `net.mptcp.pm_type`
   * Misc small optimisations and code coverage
 * **v6.16**: _Prep work and code coverage_
-  * New `MPJoinRejected` MIB counter
+  * New `MPJoinRejected` MIB counters
   * Preparation work for future PM and Sched written in BPF
   * Improved [code coverage](https://ci-results.mptcp.dev/lcov/export/index.html)
 * **v6.17**: `TCP_MAXSEG`
   * Support `TCP_MAXSEG` socket option.
+  * More TCP fallbacks MIB counters
 * **v6.18**: _perf, PM, `ADD_ADDR` retransmissions, `laminar`_
   * perf: record subflows in RPS table for effective aRFS
   * perf: receive buffer auto-tuning improvement
