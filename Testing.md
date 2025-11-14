@@ -152,6 +152,12 @@ scripts/config --enable CONFIG_LOCKUP_DETECTOR
 make olddefconfig
 ```
 
+```
+scripts/config --enable CONFIG_PREEMPT
+
+make olddefconfig
+```
+
 Before running syzkaller you will need to create a config file. Here is a `config.cfg` template, with some exclusions for system calls that can consume significant test time but are not relevant for MPTCP. Be sure to substitute the directory names as needed for your system anywhere you see `$ENVIRONMENT_VARIABLE-style` names (except the `enable_syscalls` list). You can also increase the vm count variable depending on your available CPU cores and memory.
 
 ```json
