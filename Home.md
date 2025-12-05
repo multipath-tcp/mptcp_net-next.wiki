@@ -251,8 +251,13 @@ In Chinese (中文):
   * internal: use HMAC-SHA256 library instead of open-coded HMAC
   * internal: many confusing in-kernel PM specific variables have been renamed
   * (usable client side with C-flag for the in-kernel PM, and announce when this flag is set in the Netlink notifications: backported to stable versions)
-* **v6.19**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/17)
+* **v6.19**: _backlog for RX packet processing_
+  * Make MPTCP use Rx backlog processing. This lowers the lock pressure, improving the Rx performance.
+  * `memcg` accounting for passive sockets
+  * Netlink counters: new fullmesh endpoints counter per connection
+  * selftests: cache counters & better stats in case of issues
+* **v6.20/v7.0**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/18)
 
 
 ## Resources
