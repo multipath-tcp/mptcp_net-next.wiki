@@ -256,8 +256,13 @@ In Chinese (中文):
   * `memcg` accounting for passive sockets
   * Netlink counters: new fullmesh endpoints counter per connection
   * selftests: cache counters & better stats in case of issues
-* **v6.20/v7.0**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/18)
+* **v7.0**: _`splice()` improvements_
+  * `splice()` perf improvements
+  * New `mptcp_rcvbuf_grow` tracepoint
+  * Prepare future receive buffer improvements 
+  * support `.read_sock` interface, for future in-kernel extensions
+* **v7.1**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/19)
 
 
 ## Resources
