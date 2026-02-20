@@ -184,10 +184,11 @@ Before running syzkaller you will need to create a config file. Here is a `confi
 		"syz_emit_ethernet", "syz_extract_tcp_res",
 		"syz_genetlink_get_family_id", "syz_init_net_socket",
 		"mkdirat$cgroup*", "openat$cgroup*", "write$cgroup*",
-		"clock_gettime", "bpf", "openat$tun", "openat$ppp",
-		"syz_open_procfs$namespace", "syz_80211_*", "nanosleep",
-		"openat$nci", "ioctl$IOCTL_GET_NCIDEV_IDX", "openat$rfkill",
-		"openat$6lowpan*", "openat$pidfd", "openat$tcp*"
+		"clock_gettime", "bpf", "syz_open_procfs$namespace",
+		"nanosleep", "openat$tcp*"
+		# "openat$tun", "openat$ppp", "openat$nci", "openat$6lowpan*",
+		# "openat$pidfd", "openat$rfkill",
+		# "ioctl$IOCTL_GET_NCIDEV_IDX", "syz_80211_*"
 	],
 	"experimental": {
 		"focus_areas": [ {"filter": {"files": ["^net/mptcp"]}, "weight": 10.0} ]
