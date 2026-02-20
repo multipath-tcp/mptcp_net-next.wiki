@@ -100,7 +100,7 @@ scripts/config --enable CONFIG_BOOTPARAM_SOFTLOCKUP_PANIC
 scripts/config --enable CONFIG_DETECT_HUNG_TASK
 scripts/config --enable CONFIG_WQ_WATCHDOG
 
-scripts/config --enable CONFIG_TUN
+scripts/config --enable CONFIG_TUN CONFIG_TAP
 
 make olddefconfig
 ```
