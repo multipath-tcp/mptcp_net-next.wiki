@@ -37,3 +37,13 @@ docker run --pull always -v "${PWD}:${PWD}:rw" -w "${PWD}" --privileged --rm -it
 ```
 
 For more details: https://github.com/multipath-tcp/mptcp-upstream-virtme-docker
+
+## AI reviews
+
+The same tool from NIPA and also used on Netdev ML is used to help with the reviews. The other goal is to avoid having already reviewed MPTCP  patches being blocked due to details reported by it when the patches are sent on Netdev.
+
+Results are also available on Patchwork, like the others. There are and will be false positives, and technical issues, e.g. it doesn't support `Based-on` yet, etc. So please keep that in mind when looking at them, no need to fix wrong issues or address impossible states!
+
+Note that the details are not directly visible on purpose, not to be tempted to send new revisions more that once per 24h.
+
+Instructions to "reproduce" (or getting something as close as possible) are available there: https://netdev-ai.bots.linux.dev/ai-local.html
