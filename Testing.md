@@ -154,6 +154,20 @@ make olddefconfig
 ```
 
 ```
+./scripts/config -d CONFIG_KASAN
+./scripts/config -e CONFIG_KCSAN
+
+make olddefconfig
+```
+
+```
+./scripts/config -d CONFIG_KASAN
+./scripts/config -e CONFIG_KMSAN
+
+LLVM=1 LLVM_IAS=1 CC=clang ARCH="$(uname -m)" make olddefconfig
+```
+
+```
 scripts/config --enable CONFIG_PREEMPT
 
 make olddefconfig
