@@ -261,8 +261,11 @@ In Chinese (中文):
   * New `mptcp_rcvbuf_grow` tracepoint
   * Prepare future receive buffer improvements 
   * support `.read_sock` interface, for future in-kernel extensions
-* **v7.1**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/19)
+* **v7.1**: _improve recvbuf sizing + `MSG_EOR`_
+  * Improve dynamic recveive buffer sizing in MPTCP, especially in low latency networks, to limit burstiness and avoid buffer size drifting up
+  * Support `send(..., MSG_EOR)` in MPTCP to flush a segment as quickly as possible
+* **v7.2**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/20)
 
 
 ## Resources
