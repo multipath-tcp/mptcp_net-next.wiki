@@ -264,8 +264,12 @@ In Chinese (中文):
 * **v7.1**: _improve recvbuf sizing + `MSG_EOR`_
   * Improve dynamic recveive buffer sizing in MPTCP, especially in low latency networks, to limit burstiness and avoid buffer size drifting up
   * Support `send(..., MSG_EOR)` in MPTCP to flush a segment as quickly as possible
-* **v7.2**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/20)
+* **v7.2**: _PM: increase limits + send `ADD_ADDRv6` + port_
+  * PM: in-kernel: increase all limits to 64 and endpoints to 255 to be able to create more than 8 subflows per connection
+  * PM: allow sending `ADD_ADDR` with an IPv6 address and a port by disabling TCP Timestamps on this packet, if used
+  * PM: various cleanups to improve the code
+* **v7.3**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/21)
 
 
 ## Resources
