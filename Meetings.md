@@ -13,6 +13,9 @@ The MPTCP upstreaming community usually meets [virtually](https://meet.google.co
 * [2026-07-01](https://annuel2.framapad.org/p/mptcp_upstreaming_20260701)
 * [2026-07-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20260715) **/!\ Exceptionally cancelled  /!\**
 * [2026-07-29](https://annuel2.framapad.org/p/mptcp_upstreaming_20260729)
+* [2026-08-12](https://annuel2.framapad.org/p/mptcp_upstreaming_20260812)
+* [2026-08-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20260826)
+* [2026-09-09](https://annuel2.framapad.org/p/mptcp_upstreaming_20260909)
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
 
