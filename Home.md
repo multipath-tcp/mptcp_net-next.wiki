@@ -27,12 +27,13 @@ Please visit our [Setup](https://www.mptcp.dev/setup.html) page.
 In English:
 
 * [Multipath TCP on RHEL 8: From one to many subflows](https://developers.redhat.com/articles/2021/10/20/multipath-tcp-rhel-8-one-many-subflows) (blog)
-* [FOSDEM 2023 (February 2023)](https://fosdem.org/2023/schedule/event/mptcp_upstream/) (video)
-* [Linux Plumbers Conference (LPC) Networking Track (September 2022)](https://lpc.events/event/16/contributions/1354/) (video)
-* [Netdev 0x14 (August 2020)](https://netdevconf.info/0x14/session.html?talk-using-upstream-MPTCP-in-linux-systems) (video)
+* [Netdev 0x19: MPTCP: present, future, and its development workflow (March 2025)](https://netdevconf.info/0x19/sessions/bof/mptcp-present-future-and-its-development-workflow-ci.html) (video)
+* [FOSDEM 2023: MPTCP in the upstream kernel (February 2023)](https://fosdem.org/2023/schedule/event/mptcp_upstream/) (video)
+* [Linux Plumbers Conference (LPC) Networking Track: MPTCP: Extending kernel functionality with eBPF and Netlink (September 2022)](https://lpc.events/event/16/contributions/1354/) (video)
+* [Netdev 0x14: Using Upstream MPTCP in Linux Systems (August 2020)](https://netdevconf.info/0x14/session.html?talk-using-upstream-MPTCP-in-linux-systems) (video)
 * [Multipath TCP on Red Hat Enterprise Linux 8.3, From 0 to 1 subflows (August 2020)](https://developers.redhat.com/blog/2020/08/19/multipath-tcp-on-red-hat-enterprise-linux-8-3-from-0-to-1-subflows/) (blog)
-* [Linux Plumbers Conference (LPC) Networking Track (September 2019)](https://linuxplumbersconf.org/event/4/contributions/435/) (video)
-* [Netdev 0x12 (July 2018)](https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel) (video)
+* [Linux Plumbers Conference (LPC) Networking Track: Multipath TCP Upstreaming (September 2019)](https://linuxplumbersconf.org/event/4/contributions/435/) (video)
+* [Netdev 0x12: How hard can it be? Adding Multipath TCP to the upstream kernel (July 2018)](https://www.netdevconf.org/0x12/session.html?how-hard-can-it-be-adding-multipath-tcp-to-the-upstream-kernel) (video)
 
 In Chinese (中文):
 
