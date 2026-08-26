@@ -4,18 +4,9 @@ The MPTCP upstreaming community usually meets [virtually](https://meet.google.co
 
 ### Next Meetings
 
-* [2026-04-08](https://annuel2.framapad.org/p/mptcp_upstreaming_20260408)
-* [2026-04-22](https://annuel2.framapad.org/p/mptcp_upstreaming_20260422)
-* [2026-05-06](https://annuel2.framapad.org/p/mptcp_upstreaming_20260506)
-* [2026-05-21](https://annuel2.framapad.org/p/mptcp_upstreaming_20260521) **/!\ Exceptionally on Thursday at 0.30 UTC /!\**
-* [2026-06-03](https://annuel2.framapad.org/p/mptcp_upstreaming_20260603) **/!\ Exceptionally cancelled  /!\**
-* [2026-06-17](https://annuel2.framapad.org/p/mptcp_upstreaming_20260617)
-* [2026-07-01](https://annuel2.framapad.org/p/mptcp_upstreaming_20260701)
-* [2026-07-15](https://annuel2.framapad.org/p/mptcp_upstreaming_20260715) **/!\ Exceptionally cancelled  /!\**
-* [2026-07-29](https://annuel2.framapad.org/p/mptcp_upstreaming_20260729)
-* [2026-08-12](https://annuel2.framapad.org/p/mptcp_upstreaming_20260812)
 * [2026-08-26](https://annuel2.framapad.org/p/mptcp_upstreaming_20260826)
 * [2026-09-09](https://annuel2.framapad.org/p/mptcp_upstreaming_20260909)
+* [2026-09-23](https://annuel2.framapad.org/p/mptcp_upstreaming_20260923) → probably cancelled
 
 Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/p/mptcp_upstreaming_%Y%m%d`.
 
@@ -23,6 +14,13 @@ Notes are written during the meeting on Framapad: `https://annuel2.framapad.org/
 
 Available on [lore](https://lore.kernel.org/mptcp/?q=%5BWeekly+meetings%5D+MoM):
 
+* [2026-08-12](https://lore.kernel.org/mptcp/f040042e-a9af-4030-a5ee-fa142e1e38f6@kernel.org/T/)
+* [2026-07-29](https://lore.kernel.org/mptcp/eed15df1-8533-4c32-84b5-4d58d87275a9@kernel.org/T/)
+* [2026-06-17](https://lore.kernel.org/mptcp/c4348f04-b680-4637-8edb-8fce0ade9c3c@kernel.org/T/)
+* [2026-05-21](https://lore.kernel.org/mptcp/1cecb443-cc27-4bb0-966c-52af48df58d5@kernel.org/T/)
+* [2026-05-06](https://lore.kernel.org/mptcp/b10096fb-96f7-4b5d-a836-8746f0f18c6f@kernel.org/T/)
+* [2026-04-22](https://lore.kernel.org/mptcp/a3c7bdc8-7884-4dfe-b7f4-1a97fea57f59@kernel.org/T/)
+* [2026-04-08](https://lore.kernel.org/mptcp/b5ddad96-20c2-4a2b-86ac-5b0adc38126a@kernel.org/T/)
 * [2026-03-25](https://lore.kernel.org/mptcp/0e581740-6031-492a-b997-2aaa359e59e6@kernel.org/T/)
 * [2026-03-11](https://lore.kernel.org/mptcp/fa383ead-57a7-472e-8489-dbfdcbb6caf1@kernel.org/T/)
 * [2026-02-25](https://lore.kernel.org/mptcp/517b9083-394e-4b82-a327-d7c22f92c817@kernel.org/T/)
