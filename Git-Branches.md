@@ -16,7 +16,12 @@
 
 Simply base your dev branch on top of the `for-review`/`for-review-net` branches or the `export`/`export-net` one.
 
-If you work on top of the `export`/`export-net` branches (instead of the `for-review`/`for-review-net` ones), use `git rebase --onto` or `git reset + cherry-pick` to sync with the latest version.
+If you work on top of the `export`/`export-net` branches (instead of the `for-review`/`for-review-net` ones), use `git rebase --onto` (or `git reset + cherry-pick`) to sync with the latest version, e.g. if you are using b4:
+
+```console
+git fetch origin  # adapt here and below if needed
+git rebase --onto origin/export "$(b4 prep --show-info base-commit)"
+```
 
 # For MPTCP Maintainers only
 
