@@ -10,9 +10,12 @@
 - `for-review` → same as `t/upstream` but without TopGit files: can be used as a base and target for your reviews, easier to rebase
 - `for-review-net` → same as `t/upstream-net` but without TopGit files: can be used as a base and target for your reviews, easier to rebase
 
+> [!IMPORTANT]
+> TopGit is used to ease the maintenance and track all modifications, e.g. if we need to modify an existing commit from the `export` branch before sending it to netdev. **You don't need to use TopGit to send patches**.
+
 # Which branch to use?
 
-**Important**: TopGit is used to ease the maintenance and track all modifications, e.g. if we need to modify an existing commit from the `export` branch before sending it to netdev. **You don't need to use TopGit to send patches**.
+Short answer: `export`.
 
 Simply base your dev branch on top of the `export` branches (or the `for-review` one). Prefer the non `-net` branches: it is easier to review on top of them, to resolve conflicts once applied, and the CI will try to apply your patches on top of the `export` branch.
 
