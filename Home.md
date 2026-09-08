@@ -270,8 +270,13 @@ In Chinese (中文):
   * PM: in-kernel: increase all limits to 64 and endpoints to 255 to be able to create more than 8 subflows per connection
   * PM: allow sending `ADD_ADDR` with an IPv6 address and a port by disabling TCP Timestamps on this packet, if used
   * PM: various cleanups to improve the code
-* **v7.3**: _TODO_
-  * [WIP](https://github.com/orgs/multipath-tcp/projects/21)
+* **v7.3**: _OoO queue pruning_
+  * Out-of-Order queue pruning: in case of extreme memory pressure
+  * Honour `tcp_rto_min_us` and `tcp_rto_max_ms` sysctl knobs for MPTCP level retransmissions
+  * More MIB counters for MPTCP RST cases
+  * [`mptcpify`](https://github.com/multipath-tcp/mptcp_net-next/blob/export/tools/testing/selftests/bpf/progs/mptcpify.c): support socket type flags.
+* **v7.4**: _TODO_
+  * [WIP](https://github.com/orgs/multipath-tcp/projects/22)
 
 
 ## Resources
