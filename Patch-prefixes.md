@@ -14,4 +14,7 @@ We are then using different tags:
 * `[PATCH net]`: sent to netdev ML for -net and MPTCP ML is in CC
   * [[Patchwork]] status can be `Deferred`.
 
+> [!IMPORTANT]
+> With the `mptcp-ne(x)t` prefixes, **DON'T** cc the Netdev mailing list and net maintainers, **ONLY** the MPTCP mailing list.
+
 Please try to think about that ;-)
